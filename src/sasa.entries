@@ -1,0 +1,33 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x8010   # INIT
+0x81D4   # la interrupcion: INIT la pone en FD9A
+0x8F47   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x8F9C   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x8FE8   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x903D   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x91CE   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x91D1   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x925E   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9266   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x927E   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9285   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x941C   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x941F   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9422   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x944E   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x94C1   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9563   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9567   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9590   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x95DD   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x964E   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x96B2   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x96E9   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x973C   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9780   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x97B0   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9826   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9835   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x985A   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9D6D   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095
+0x9D7C   # tabla de saltos de la escena: 8B5D, 8C25, 8CED y 8DB5 se copian en E095

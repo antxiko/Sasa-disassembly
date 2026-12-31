@@ -1,0 +1,2440 @@
+# Notas de Sasa. L nombre, C comentario, B cabecera, D datos, F anchura
+D 0x8000 0x8010 cabecera "AB" y la direccion de INIT, 0x8010
+D 0x8295 0x829B giros_de_la_portada Hacia donde mira el muñeco en la portada
+D 0x82B8 0x82C4 teclas_del_menu Las teclas del 1 al 6: como se lee cada una y que numero es
+D 0x85CD 0x85DB valores_de_la_portada Los sprites del muñeco y las marcas del principio
+D 0x8910 0x891F texto_player_ready "PLAYER" y "READY", con los caracteres del juego
+D 0x8976 0x8987 texto_player_game_over "PLAYER" y "GAME OVER"
+D 0x8A3C 0x8A5C dificultad_de_cada_escena Dieciseis direcciones: una por escena, cuatro vueltas
+D 0x8A5C 0x8AFC dificultades Diez bytes por escena: cada cuanto se mueven y salen los enemigos, cuantos, y cuantas bombas
+D 0x8AFC 0x8B23 valores_de_la_partida Las cuentas del principio y los marcadores a cero
+D 0x8B23 0x8B3E valores_de_la_escena Las piezas de la fabrica y otras cuentas
+D 0x8B3E 0x8B5D valores_de_cada_vida Las cuentas que se ponen a cero en cada intento
+D 0x8B5D 0x8BB1 escena_1 El helicoptero: que dibujar, adonde saltan sus rutinas y sus margenes
+D 0x8BB1 0x8C25 sprites_escena_1 Los sprites del principio
+D 0x8C25 0x8C79 escena_2 La fabrica
+D 0x8C79 0x8CED sprites_escena_2 Los sprites del principio
+D 0x8CED 0x8D41 escena_3 El mar
+D 0x8D41 0x8DB5 sprites_escena_3 Los sprites del principio
+D 0x8DB5 0x8E09 escena_4 La sala
+D 0x8E09 0x8E7D sprites_escena_4 Los sprites del principio
+D 0x8E7D 0x8E91 dibujos_del_muelle Los pasos del muelle y de las recargas
+D 0x8E91 0x8E9B alturas_escena_1 A que altura puede salir un enemigo
+D 0x8E9B 0x8EA5 alturas_escena_3 Lo mismo, en el mar
+D 0x8EA5 0x8EAF alturas_escena_4 Lo mismo, en la sala
+D 0x8EAF 0x8EB8 alturas_de_la_oleada Lo mismo, las vasijas de la oleada
+D 0x8EB8 0x8EBE colores_de_los_tesoros De que color es cada tesoro, segun los que falten
+D 0x8EBE 0x8EC2 colores_de_la_oleada De que color es cada oleada
+D 0x8EC2 0x8ECA colores_de_los_marcos Los colores por los que pasan los marcos de la sala
+D 0x8ECA 0x8F0B lista_del_azar El azar del juego: una lista de numeros de 0 a 10 que se leen en orden
+D 0x8F0B 0x8F23 retroceso_normal Doce pasos: cuanto se mueve y cuanto espera
+D 0x8F23 0x8F3B retroceso_en_la_sala Lo mismo, donde no hay peso
+D 0x8F3B 0x8F41 pasos_a_la_derecha Los dibujos de andar
+D 0x8F41 0x8F47 pasos_a_la_izquierda Los del otro lado
+D 0x93A2 0x93AA palanca_a_direccion Que direccion es cada posicion de la palanca
+D 0xAB70 0xAB77 musica_de_la_sala_1 Voz C, a veces
+D 0xAB77 0xAB87 musica_de_la_sala_2 Voz C, las demas
+D 0xAB87 0xAB92 musica_de_la_oleada Voz C, mientras hay oleada
+D 0xAB92 0xABA2 ruido_sin_balas Se ha gastado la ultima
+D 0xABA2 0xABC1 ruido_sin_saltos Se ha gastado la barra de saltos
+D 0xABC1 0xABC5 ruido_de_explosion Una nota
+D 0xABC5 0xABD8 ruido_de_enemigo Sale un enemigo en la fabrica
+D 0xABD8 0xABE5 ruido_en_el_mar Bomba destruida
+D 0xABE5 0xABFE musica_empieza_oleada Llega la oleada
+D 0xABFE 0xAC33 musica_vasija_a Al darle a una vasija, la primera voz
+D 0xAC33 0xAC68 musica_vasija_b La segunda
+D 0xAC68 0xAC9D musica_enemigo_a1 Al darle a un rombo de la sala
+D 0xAC9D 0xACD2 musica_enemigo_b1 La segunda voz
+D 0xACD2 0xAD07 musica_enemigo_a2 Otra que le puede tocar
+D 0xAD07 0xAD3C musica_enemigo_b2 La segunda voz
+D 0xAD3C 0xAD49 ruido_de_pulpo Al darle a un pulpo
+D 0xAD49 0xAD5F ruido_de_tesoro Al coger un tesoro
+D 0xAD5F 0xAD6B ruido_de_bote Al botar en el vehiculo
+D 0xAD6B 0xAD71 tonos_de_burbujas Las burbujas del mar
+D 0xAD71 0xAD7E musica_muerte_a La primera voz
+D 0xAD7E 0xAD8F musica_muerte_b La segunda
+D 0xAD8F 0xADA8 musica_letrero_a Antes de empezar, la primera voz
+D 0xADA8 0xADCA musica_letrero_b La segunda
+D 0xADCA 0xADD1 ruido_de_paso Al andar
+D 0xADD1 0xADDB ruido_del_helicoptero Las aspas
+D 0xADDB 0xADE5 ruido_de_disparo_en_el_mar El disparo bajo el agua
+D 0xADE5 0xADED registros_del_video Los ocho registros del chip de video
+D 0xADED 0xADFD lista_portada Que dibujos y en que sitio
+D 0xADFD 0xAE1C lista_menu Los del menu
+D 0xAE1C 0xAE29 lista_dos_jugadores Los de cuantos joysticks
+D 0xAE29 0xAE36 lista_marcadores Los de abajo
+D 0xAE36 0xAE52 lista_escena_1 Los del aire
+D 0xAE52 0xAE98 lista_escena_2 Los de la fabrica
+D 0xAE98 0xAE9F lista_escena_3 Los del mar
+D 0xAE9F 0xAEC4 lista_escena_4 Los de la sala
+D 0xAEC4 0xAECE dibujos_portada Donde esta cada uno
+D 0xAECE 0xAEDC dibujos_menu Donde esta cada uno
+D 0xAEDC 0xAEE4 dibujos_dos_jugadores Donde esta cada uno
+D 0xAEE4 0xAEEC dibujos_marcadores Donde esta cada uno
+D 0xAEEC 0xAEFE dibujos_escena_1 Donde esta cada uno
+D 0xAEFE 0xAF10 dibujos_escena_2 Donde esta cada uno
+D 0xAF10 0xAF14 dibujos_escena_3 Donde esta cada uno
+D 0xAF14 0xAF24 dibujos_escena_4 Donde esta cada uno
+D 0xAF24 0xB26C dibujos Todos: ancho, alto y caracteres
+D 0xB26C 0xB356 caracteres_repetidos Ocho lineas y cuantas veces va
+D 0xB356 0xB51E caracteres Los caracteres: letras, cifras, ladrillos, nubes, monte y barco
+D 0xB51E 0xB5F9 colores Los colores, repetidos: cuantos y cual. Se cargan tambien como caracteres, y salen garabatos que no usa nadie
+D 0xB5F9 0xB60C colores_letras Los de las letras
+D 0xB60C 0xBF6C sprites_guardados Setenta y cinco sprites de 16 x 16
+D 0xBF6C 0xBF82 sprites_comunes De donde, adonde y cuantos bytes
+D 0xBF82 0xBF8C sprites_comunes_girados Los que se dibujan del otro lado
+D 0xBF8C 0xBF9F sprites_escena_1_lista Los del aire
+D 0xBF9F 0xBFA9 girados_escena_1 Y girados
+D 0xBFA9 0xBFB9 sprites_escena_2_lista Los de la fabrica
+D 0xBFB9 0xBFBD girados_escena_2 Y girados
+D 0xBFBD 0xBFD0 sprites_escena_3_lista Los del mar
+D 0xBFD0 0xBFDA girados_escena_3 Y girados
+D 0xBFDA 0xBFEA sprites_escena_4_lista Los de la sala
+D 0xBFEA 0xBFEE girados_escena_4 Y girados
+D 0xBFEE 0xC000 resto_en_cifras "08080808001C22221C": un caracter, escrito en hexadecimal. No lo lee nadie
+B 0x8010 ===== EL ARRANQUE =====
+L 0x8010 inicio
+C 0x8014 el gancho de la interrupcion
+C 0x8019 el gancho de la interrupcion
+C 0x8021 un JP al final de los ganchos: los NOP de delante llevan hasta el
+C 0x8023 el final de los ganchos, donde salta
+C 0x8029 adonde salta
+C 0x802C las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x802F las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8031 la escena, desde 0; las cuatro se repiten
+C 0x8039 pantalla apagada
+C 0x803C un registro del chip de video
+C 0x8042 direccion de la VRAM, para escribir
+L 0x8047 borra_la_vram
+C 0x8047 un byte a la VRAM
+C 0x804A los 16 KB
+C 0x8051 caracteres repetidos
+C 0x8058 direccion de la VRAM, para escribir
+L 0x805B caracteres_que_se_repiten Hasta un cero: ocho lineas y cuantas veces
+C 0x8060 ocho lineas cada vez
+C 0x8062 copia a la VRAM, desde donde estaba
+C 0x8076 caracteres
+C 0x807C direccion de la VRAM, para escribir
+L 0x807F los_demas_caracteres
+C 0x8081 copia a la VRAM, desde donde estaba
+C 0x8087 en los colores de los caracteres
+C 0x808A colores
+C 0x808E pone colores en la VRAM
+C 0x8091 en los colores de los caracteres
+C 0x8094 colores letras
+C 0x8098 pone colores en la VRAM
+C 0x809E a los otros dos tercios de la pantalla
+C 0x80A4 copia dentro de la VRAM
+C 0x80B0 copia dentro de la VRAM
+C 0x80B3 en los colores de los caracteres
+C 0x80B6 en los colores de los caracteres
+C 0x80BC copia dentro de la VRAM
+C 0x80BF en los colores de los caracteres
+C 0x80C2 en los colores de los caracteres
+C 0x80C8 copia dentro de la VRAM
+L 0x80CB portada
+C 0x80CB las tres voces
+C 0x80CD calla las voces que diga A
+C 0x80D0 vacia los sprites
+C 0x80D5 registros del video
+L 0x80D9 registros
+C 0x80DC un registro del chip de video
+C 0x80E2 los ocho
+C 0x80E6 los valores del principio
+C 0x80E9 sprites comunes
+C 0x80EC la lista de sprites
+C 0x80EF carga los sprites de la lista
+C 0x80F2 sprites comunes girados
+C 0x80F5 la lista de sprites girados
+C 0x80F8 carga sprites, dados la vuelta
+C 0x80FB lista portada
+C 0x80FE la lista de lo que hay que dibujar
+C 0x8101 dibujos portada
+C 0x8104 donde estan esos dibujos
+C 0x8107 dibuja la lista entera
+C 0x810A cuantos joysticks: FDh, uno; FBh, dos
+C 0x8112 cuantos joysticks: FDh, uno; FBh, dos
+C 0x8115 la portada
+C 0x8117 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x811A la musica del letrero
+L 0x8120 elige_modo
+C 0x8125 calla las voces que diga A
+C 0x812B una espera
+C 0x812E pantalla en negro
+C 0x8131 lista menu
+C 0x8134 la lista de lo que hay que dibujar
+C 0x8137 dibujos menu
+C 0x813A donde estan esos dibujos
+C 0x813D dibuja la lista entera
+C 0x8140 fondo azul
+C 0x8143 un registro del chip de video
+C 0x8149 un registro del chip de video
+C 0x814F las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8152 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8154 de 4 en adelante, dos jugadores
+L 0x815D que_escena 1, practica: desde la primera. 2, desde la quinta. 3, desde la novena
+C 0x8162 una menos, porque al empezar se suma
+C 0x8163 la escena, desde 0; las cuatro se repiten
+C 0x8166 la escena guardada del jugador 2
+C 0x816D cuantos joysticks: FDh, uno; FBh, dos
+C 0x8170 ¿ya lo preguntó antes?
+C 0x8174 pantalla en negro
+C 0x8177 vacia los sprites
+C 0x817A lista dos jugadores
+C 0x817D la lista de lo que hay que dibujar
+C 0x8180 dibujos dos jugadores
+C 0x8183 donde estan esos dibujos
+C 0x8186 dibuja la lista entera
+L 0x8189 cuantos_joysticks
+C 0x818B una fila del teclado
+C 0x818E el 1
+C 0x8192 el 2
+L 0x8196 lo_apunta
+C 0x8196 cuantos joysticks: FDh, uno; FBh, dos
+L 0x8199 a_jugar
+C 0x819B lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x819E fondo negro
+C 0x81A1 un registro del chip de video
+C 0x81A4 lista marcadores
+C 0x81A7 la lista de lo que hay que dibujar
+C 0x81AA dibujos marcadores
+C 0x81AD donde estan esos dibujos
+C 0x81B0 dibuja la lista entera
+C 0x81B3 los puntos y el record
+L 0x81BC espera_a_la_interrupcion Todo el juego va dentro de ella
+C 0x81BC las luces del teclado o del joystick
+C 0x81BF la escena, desde 0; las cuatro se repiten
+C 0x81C6 lo mismo, el otro
+C 0x81CB pantalla encendida, y con interrupciones
+C 0x81CE un registro del chip de video
+L 0x81D2 da_vueltas
+L 0x81D4 interrupcion No vuelve por la BIOS: tira lo que habia guardado y hace lo suyo
+C 0x81D4 el estado del chip de video, y lo pone a cero
+C 0x81D6 el estado del chip de video
+L 0x81DB tira_la_pila Once parejas de registros
+C 0x81E4 si esta en pausa
+C 0x81E9 en pausa
+C 0x81EB lleva los sprites a la VRAM
+C 0x81EE lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x8202 la escena: su rutina de cada vuelta
+C 0x8216 los puntos y el record
+C 0x8219 la voz A
+C 0x821C la voz B
+C 0x821F la voz C
+C 0x8222 y las va apagando
+L 0x8225 sale
+L 0x8228 mira_la_pausa
+C 0x8228 la cuenta de la pausa
+C 0x822C una cuenta atras que se recarga sola
+C 0x8232 una fila del teclado
+C 0x8235 ESC
+C 0x8238 veinte interrupciones para soltarla
+C 0x823C si esta en pausa
+C 0x8241 si esta en pausa
+L 0x8245 mira_el_reinicio CTRL y STOP
+C 0x8247 una fila del teclado
+C 0x824F una fila del teclado
+L 0x825B anima_la_portada
+C 0x825B el reloj de la portada
+C 0x825F el reloj de la portada
+C 0x8263 cada 32 interrupciones, mira hacia otro lado
+C 0x826B y cada 16, dispara
+C 0x8272 el retroceso
+C 0x8275 mueve las balas
+C 0x8278 el ruido del disparo
+C 0x827B ¿ha acabado la musica?
+L 0x8282 gira_en_la_portada
+C 0x8282 la cuenta de los giros de la portada
+C 0x8286 una cuenta atras que se recarga sola
+C 0x8291 mira hacia ese lado
+L 0x829B anima_el_letrero
+C 0x829B ¿ha acabado la musica?
+L 0x82A2 menu
+C 0x82A4 una fila del teclado
+C 0x82A7 teclas del menu
+L 0x82AC busca_la_tecla
+C 0x82AF dos bytes por tecla
+L 0x82B5 esa_tecla
+L 0x82C4 mando_1
+L 0x82CA mando_2
+L 0x82CE al_registro_7
+C 0x82D1 lee un registro del sonido
+C 0x82D8 un registro del sonido
+L 0x82DE azar No sortea nada: lee la lista de 8ECA, un numero cada vez, de atras adelante
+C 0x82E2 por donde va la lista del azar
+C 0x82E6 una cuenta atras que se recarga sola
+C 0x82EC la cuenta para sacar enemigos
+C 0x82F4 por donde va la lista del azar
+L 0x82F7 el_que_toca
+C 0x82F7 lista del azar
+L 0x8308 colores Cuantos y cual, hasta FF
+C 0x8308 direccion de la VRAM, para escribir
+L 0x830B un_color
+C 0x8311 llena
+L 0x8320 dibuja HL, el sitio; IX, ancho, alto y caracteres
+C 0x8321 fila 0, columna 0
+C 0x8325 32 bytes
+L 0x8332 una_fila
+C 0x8333 copia a la VRAM
+C 0x8337 la fila siguiente
+L 0x833D copia_en_la_vram
+C 0x833D direccion de la VRAM, para leer
+C 0x8340 un byte de la VRAM
+C 0x8345 direccion de la VRAM, para escribir
+C 0x8348 un byte a la VRAM
+L 0x8353 dibuja_lista Que dibujo y donde, hasta FF
+C 0x8353 la lista de lo que hay que dibujar
+L 0x8357 un_dibujo
+C 0x8357 donde estan esos dibujos
+C 0x8366 dos bytes por direccion
+L 0x836C su_direccion
+C 0x8377 el sitio en la pantalla
+C 0x837D un dibujo en la pantalla
+L 0x8388 carga_sprites
+C 0x8388 la lista de sprites
+L 0x838C un_sprite
+C 0x838C sprites guardados
+C 0x8396 en los dibujos de los sprites
+C 0x839E por 32
+C 0x83A7 por 32
+C 0x83AF copia a la VRAM
+L 0x83BA carga_sprites_girados Para que miren hacia el otro lado
+C 0x83BA la lista de sprites girados
+L 0x83BE un_grupo
+C 0x83BE sprites guardados
+C 0x83C8 en los dibujos de los sprites
+C 0x83D0 por 32
+C 0x83D9 por 32
+L 0x83E1 uno
+C 0x83E5 lo gira
+C 0x83EC un renglon de la pantalla
+L 0x83FC gira_uno
+C 0x83FC un renglon de la pantalla
+C 0x8400 primero la mitad derecha
+L 0x8402 media
+C 0x8406 direccion de la VRAM, para escribir
+L 0x840B una_linea
+C 0x840E un bit por cada punta
+L 0x8411 un_bit
+C 0x8415 ese punto esta vacio
+L 0x841A el_siguiente_bit
+C 0x8421 un byte a la VRAM
+L 0x842B calla_voces
+C 0x8433 un registro del sonido
+C 0x8436 voz A
+C 0x8439 voz A
+L 0x843B calla_b
+C 0x8442 un registro del sonido
+C 0x8445 voz B
+C 0x8448 voz B
+L 0x844A calla_c
+C 0x8451 un registro del sonido
+C 0x8454 voz C
+C 0x8457 voz C
+L 0x845B quita_los_sprites_de_los_demas
+C 0x845D las dos recargas, o el muelle
+C 0x8462 las dos recargas, o el muelle
+C 0x8467 las dos bombas
+C 0x846C las dos bombas
+L 0x8474 por_32
+L 0x8477 por_dos
+L 0x8483 cuenta_atras En IY, lo que falta y con que se recarga. Z, cuando llega a cero
+C 0x848D y vuelta a empezar
+L 0x8491 espera
+L 0x8493 espera_larga
+L 0x8496 espera_corta
+C 0x8496 256 vueltas vacias
+L 0x849F boton
+C 0x849F el joystick
+C 0x84AA una fila del teclado
+L 0x84B0 palanca Devuelve los cuatro bits, a cero el que este apretado: 7, derecha; 0Bh, izquierda; 0Dh, abajo; 0Eh, arriba
+C 0x84B0 primero el joystick
+C 0x84B8 si no, los cursores
+C 0x84BA una fila del teclado
+L 0x84DC lee_el_joystick Uno u otro, segun quien juegue y cuantos haya
+C 0x84DC que jugador, "1" o "2"
+C 0x84E9 cuantos joysticks: FDh, uno; FBh, dos
+C 0x84EC cuantos joysticks: FDh, uno; FBh, dos
+C 0x84F4 que registro del sonido
+C 0x84F6 lo lee
+C 0x8504 su valor
+C 0x8508 que registro del sonido
+C 0x850A lo lee
+L 0x850D vacia_la_tabla_de_sprites
+C 0x850D fila 16, columna 0
+C 0x8510 direccion de la VRAM, para escribir
+C 0x8516 llena
+L 0x851A fila_del_teclado
+C 0x851A la fila del teclado
+C 0x851F la elige
+C 0x8521 sus ocho teclas
+L 0x8524 registro_del_video C, el valor; B, cual
+C 0x8526 registro o direccion del chip de video
+C 0x852B registro o direccion del chip de video
+L 0x852F para_escribir
+L 0x8531 para_leer
+C 0x8533 registro o direccion del chip de video
+C 0x8536 registro o direccion del chip de video
+L 0x853C llena
+C 0x853C un byte a la VRAM
+L 0x8542 copia
+C 0x8542 direccion de la VRAM, para escribir
+L 0x8545 copia_seguido
+L 0x8546 un_byte
+C 0x8549 un byte a la VRAM
+L 0x8551 registro_del_sonido B, cual; C, el valor
+C 0x8557 el 7 lleva tambien los puertos de los joysticks: no los toca
+C 0x855B lee un registro del sonido
+L 0x8564 al_chip
+C 0x8564 que registro del sonido
+C 0x8567 su valor
+L 0x856B lee_el_sonido
+C 0x856B que registro del sonido
+C 0x856D lo lee
+L 0x8570 valores_del_principio
+C 0x8570 valores de la partida
+C 0x8573 la cuenta de los brillos de las barras
+C 0x857E direccion de la VRAM, para escribir
+C 0x8581 sin sprites
+C 0x8583 un byte a la VRAM
+C 0x8587 la escena guardada del jugador 2
+C 0x858A cinco vidas
+C 0x858C sus vidas
+C 0x858F sus vidas
+C 0x8595 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x859D valores de la escena
+C 0x85A0 las piezas de la fabrica: linea, columna, dibujo y color
+C 0x85A8 valores de la portada
+C 0x85AB el jugador: linea
+C 0x85B5 las dos recargas, o el muelle
+C 0x85BB la cuenta de los giros de la portada
+C 0x85C1 la escena: gastar una bala
+C 0x85C6 el reloj de la portada
+C 0x85C9 calla y prepara el sonido
+B 0x85DB ===== DE UNA ESCENA A OTRA =====
+L 0x85DB ha_muerto
+C 0x85DB las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x85E2 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+L 0x85EB ha_pasado
+C 0x85EB la escena, desde 0; las cuatro se repiten
+C 0x85F4 las vidas
+C 0x85F7 una vida mas cada cuatro escenas, hasta seis
+C 0x85FC las vidas
+L 0x85FF marca_que_ha_pasado
+C 0x85FF las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8606 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+L 0x860C prepara_escena
+C 0x860E lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x8613 calla las voces que diga A
+C 0x8616 calla y prepara el sonido
+C 0x8619 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x861C las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8620 la escena, desde 0; las cuatro se repiten
+C 0x8623 repite la escena
+C 0x8624 la escena, desde 0; las cuatro se repiten
+C 0x8627 las vidas
+C 0x862A con una vida menos
+C 0x862B las vidas
+C 0x862E fin de un jugador
+L 0x8631 monta_la_escena
+C 0x8631 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8639 guarda la fabrica
+C 0x863F cambia de jugador
+C 0x8642 el letrero
+C 0x8645 la escena siguiente
+C 0x8648 los sprites de la escena
+C 0x864B dibuja la lista entera
+C 0x864E carga los sprites de la lista
+C 0x8651 carga sprites, dados la vuelta
+C 0x8654 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x865B recupera la fabrica
+C 0x865E el color del primer tesoro
+C 0x8661 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8664 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8666 sus vidas
+C 0x866D sus vidas
+L 0x867A guarda_la_fabrica Lo que se ve de las piezas, y cuales quedan
+C 0x867A fila 1, columna 0
+C 0x8683 copia dentro de la VRAM
+C 0x868F copia dentro de la VRAM
+C 0x8692 lo que falta para pasar la escena
+C 0x8695 lo que le faltaba
+C 0x8698 las piezas de la fabrica: linea, columna, dibujo y color
+C 0x869B sus piezas de la fabrica
+L 0x86A4 recupera_la_fabrica
+C 0x86A4 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x86A7 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x86AB que jugador, "1" o "2"
+L 0x86B2 la_del_1
+C 0x86B5 fila 1, columna 0
+C 0x86BB copia dentro de la VRAM
+C 0x86C7 copia dentro de la VRAM
+C 0x86CA lo que le faltaba
+C 0x86CD lo que falta para pasar la escena
+C 0x86D0 sus piezas de la fabrica
+C 0x86D3 las piezas de la fabrica: linea, columna, dibujo y color
+L 0x86DC la_del_2
+C 0x86DF fila 1, columna 0
+C 0x86E5 copia dentro de la VRAM
+C 0x86F1 copia dentro de la VRAM
+C 0x86F4 lo que le faltaba
+C 0x86F7 lo que falta para pasar la escena
+C 0x86FA sus piezas de la fabrica
+C 0x86FD las piezas de la fabrica: linea, columna, dibujo y color
+L 0x8706 siguiente_escena
+C 0x8706 la escena, desde 0; las cuatro se repiten
+C 0x870A la escena, desde 0; las cuatro se repiten
+C 0x870D la dificultad de esta escena
+C 0x8710 valores de la escena
+C 0x8713 las piezas de la fabrica: linea, columna, dibujo y color
+C 0x871E la escena, desde 0; las cuatro se repiten
+C 0x8725 la cuenta del segundo par de enemigos
+L 0x8728 que_escena_es
+C 0x872B la lista de lo que hay que dibujar
+C 0x873C escena 1
+C 0x8744 direccion de la VRAM, para escribir
+L 0x8749 la_puerta Tres caracteres de pared que hay que deshacer a tiros
+C 0x874D ocho lineas
+C 0x874F copia a la VRAM, desde donde estaba
+C 0x8755 la escena, desde 0; las cuatro se repiten
+C 0x875D la cuenta de la caida
+L 0x8761 es_la_fabrica
+C 0x8761 escena 2
+L 0x8767 es_el_mar
+C 0x8767 escena 3
+L 0x876D es_la_sala
+C 0x876D escena 4
+L 0x8773 cambia_de_jugador
+C 0x8773 las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x8776 que jugador, "1" o "2"
+C 0x877D las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x877F la escena, desde 0; las cuatro se repiten
+C 0x8782 la escena guardada del jugador 1
+C 0x8785 las vidas
+C 0x8788 sus vidas
+C 0x878B lo que falta para pasar la escena
+C 0x878E lo que le faltaba
+C 0x8791 las piezas de la fabrica: linea, columna, dibujo y color
+C 0x8794 sus piezas de la fabrica
+C 0x879C fila 1, columna 0
+C 0x87A5 copia dentro de la VRAM
+C 0x87B1 copia dentro de la VRAM
+C 0x87B6 que jugador, "1" o "2"
+C 0x87B9 la escena guardada del jugador 2
+C 0x87BC la escena, desde 0; las cuatro se repiten
+C 0x87BF sus vidas
+C 0x87C2 las vidas
+C 0x87C5 los puntos del jugador 2
+C 0x87C8 donde estan sus puntos
+L 0x87CC le_toca_al_1
+C 0x87CE la escena, desde 0; las cuatro se repiten
+C 0x87D1 la escena guardada del jugador 2
+C 0x87D4 las vidas
+C 0x87D7 sus vidas
+C 0x87DA lo que falta para pasar la escena
+C 0x87DD lo que le faltaba
+C 0x87E0 las piezas de la fabrica: linea, columna, dibujo y color
+C 0x87E3 sus piezas de la fabrica
+C 0x87EB fila 1, columna 0
+C 0x87F4 copia dentro de la VRAM
+C 0x8800 copia dentro de la VRAM
+C 0x8805 que jugador, "1" o "2"
+C 0x8808 la escena guardada del jugador 1
+C 0x880B la escena, desde 0; las cuatro se repiten
+C 0x880E sus vidas
+C 0x8811 las vidas
+C 0x8814 los puntos del jugador 1, una cifra por byte
+C 0x8817 donde estan sus puntos
+L 0x881B sprites_de_la_escena
+C 0x881B valores de cada vida
+C 0x881E si esta en el suelo
+C 0x8826 el jugador: linea
+C 0x882C la escena, desde 0; las cuatro se repiten
+C 0x883D sprites escena 1
+C 0x8842 fila 0, columna 0
+C 0x8845 el cielo
+C 0x8847 llena la pantalla
+L 0x884B los_de_la_fabrica
+C 0x884B sprites escena 2
+C 0x8850 la escena, desde 0; las cuatro se repiten
+C 0x8856 el primer enemigo, de otro color
+C 0x8858 los cuatro enemigos
+L 0x885C los_del_mar
+C 0x885C sprites escena 3
+C 0x8861 fila 4, columna 0
+C 0x8864 el agua
+C 0x8866 llena la pantalla
+L 0x886A los_de_la_sala
+C 0x886A sprites escena 4
+C 0x886F lo que falta para la primera oleada
+C 0x8872 lo que falta para la oleada
+L 0x8876 letrero_de_preparado
+C 0x8876 pantalla en negro
+C 0x8879 fila 9, columna 8
+C 0x887C texto player ready
+C 0x8882 copia a la VRAM
+C 0x8885 que jugador, "1" o "2"
+C 0x8888 un byte a la VRAM
+C 0x8890 copia a la VRAM, desde donde estaba
+C 0x8893 en los colores de los caracteres
+C 0x8896 direccion de la VRAM, para escribir
+C 0x889D llena
+C 0x88A3 que jugador, "1" o "2"
+L 0x88AB parte_del_letrero
+C 0x88AB direccion de la VRAM, para escribir
+C 0x88B2 llena
+C 0x88B5 el letrero, con su musica
+C 0x88B7 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x88BD una espera
+C 0x88C0 la musica del letrero
+C 0x88C3 para volver aqui cuando acabe
+L 0x88CA acaba_el_letrero
+C 0x88CA la pila de quien llamo al letrero
+C 0x88D0 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x88D6 un registro del chip de video
+C 0x88D9 pantalla en negro
+C 0x88DC fila 21, columna 24
+C 0x88DF direccion de la VRAM, para escribir
+C 0x88E2 las vidas
+C 0x88E9 un muñeco por cada vida de repuesto
+C 0x88EB llena
+L 0x88EE que_vuelta
+C 0x88EE fila 21, columna 29
+C 0x88F1 direccion de la VRAM, para escribir
+C 0x88F4 la escena, desde 0; las cuatro se repiten
+C 0x88FE un byte a la VRAM
+C 0x8900 lista marcadores
+C 0x8903 la lista de lo que hay que dibujar
+C 0x8906 dibujos marcadores
+C 0x8909 donde estan esos dibujos
+C 0x890C dibuja la lista entera
+L 0x891F fin_de_un_jugador
+C 0x891F pantalla en negro
+C 0x8922 fila 8, columna 12
+C 0x8925 texto player game over
+C 0x892B copia a la VRAM
+C 0x892E que jugador, "1" o "2"
+C 0x8931 un byte a la VRAM
+C 0x8933 fila 11, columna 11
+C 0x893C copia a la VRAM
+C 0x893F en los colores de los caracteres
+C 0x8942 direccion de la VRAM, para escribir
+C 0x8949 llena
+C 0x894C las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+C 0x894F las marcas: bit 0, ha muerto; 1, ha pasado; 2 a 5, los dos jugadores; 6, partida en marcha; 7, juegan dos
+L 0x8953 espera_una_tecla
+L 0x8957 una_fila_de_teclas
+C 0x8957 la fila del teclado
+C 0x895C la elige
+C 0x895E sus ocho teclas
+C 0x8962 hay una apretada
+L 0x8969 a_la_portada
+L 0x896F sigue_el_otro
+C 0x8972 una espera
+L 0x8987 llena_la_pantalla
+C 0x8987 direccion de la VRAM, para escribir
+L 0x898C doscientos_cincuenta_y_seis
+C 0x898E llena
+C 0x8994 fila 16, columna 0
+C 0x8997 direccion de la VRAM, para escribir
+C 0x899C llena
+L 0x89A0 dificultad De la 16 en adelante, las cuatro ultimas en rueda
+L 0x89A9 copia_la_dificultad
+C 0x89A9 dificultad de cada escena
+C 0x89BA la cuenta de los enemigos
+L 0x89C3 pantalla_en_negro
+C 0x89C3 fila 0, columna 0
+C 0x89C8 llena la pantalla
+C 0x89CB fila 6, columna 0
+C 0x89CE llena la pantalla
+C 0x89D3 el jugador: linea
+C 0x89D6 lleva los sprites a la VRAM
+C 0x89D9 en los dibujos de los sprites
+C 0x89DC direccion de la VRAM, para escribir
+C 0x89E3 llena
+L 0x89E7 color_del_primer_tesoro
+C 0x89E7 la escena, desde 0; las cuatro se repiten
+C 0x89F4 lo que falta para pasar la escena
+C 0x89FA el vehiculo: cuatro sprites
+C 0x89FE color
+C 0x8A01 el otro sprite: color
+L 0x8A05 prepara_el_sonido
+C 0x8A08 la cuenta de la bomba que cae
+C 0x8A0E la cuenta del disparo
+C 0x8A14 la cuenta de las burbujas
+C 0x8A19 el tono del motor de la fabrica
+C 0x8A1C callada
+C 0x8A1E voz A
+C 0x8A21 voz B
+C 0x8A24 voz C
+C 0x8A29 lo importante que es el ruido de la voz A
+C 0x8A2C lo importante que es el de la voz B
+C 0x8A2F lo importante que es el de la voz C
+C 0x8A32 si suena algun motor
+C 0x8A35 si suena una bomba
+C 0x8A38 si suena un disparo
+B 0x8F47 ===== LAS CUATRO ESCENAS =====
+L 0x8F47 vuelta_aire Una interrupcion de la primera escena
+C 0x8F47 si le toca un enemigo, muere
+C 0x8F4A si le toca una bomba, muere
+C 0x8F4D si le toca el vehiculo de lado, muere
+C 0x8F50 balas contra bombas
+C 0x8F53 balas contra enemigos
+C 0x8F56 enemigos contra bombas
+C 0x8F59 mira si esta en tierra
+C 0x8F5C bota en el vehiculo
+C 0x8F5F saca enemigos
+C 0x8F62 los helicopteros disparan
+C 0x8F65 gira
+C 0x8F68 dispara
+C 0x8F6B el retroceso
+C 0x8F6E anda
+C 0x8F71 mueve las balas
+C 0x8F74 mueve los enemigos
+C 0x8F77 mueve las bombas
+C 0x8F7A mueve el vehiculo
+C 0x8F7D las bombas te buscan
+C 0x8F80 el peso
+C 0x8F83 el muelle
+C 0x8F86 las explosiones
+C 0x8F89 los brillos
+C 0x8F8C calla el motor si no queda nadie
+C 0x8F8F el ruido del aire
+C 0x8F92 el ruido del disparo
+C 0x8F95 el motor del helicoptero
+C 0x8F98 el misil que cae
+L 0x8F9C vuelta_fabrica De la segunda
+C 0x8F9C balas contra las piezas
+C 0x8F9F lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x8FA5 si le toca un enemigo, muere
+C 0x8FA8 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x8FAE coge una recarga
+C 0x8FB1 balas contra enemigos
+C 0x8FB4 mira si pisa
+C 0x8FB7 el aviso de la puerta
+C 0x8FBA saca enemigos
+C 0x8FBD gira
+C 0x8FC0 dispara
+C 0x8FC3 el retroceso
+C 0x8FC6 anda
+C 0x8FC9 mueve las balas
+C 0x8FCC robots en los huecos
+C 0x8FCF mueve los enemigos
+C 0x8FD2 las recargas
+C 0x8FD5 el peso
+C 0x8FD8 las explosiones
+C 0x8FDB los brillos
+C 0x8FDE calla el motor si no queda nadie
+C 0x8FE1 el ruido del disparo
+C 0x8FE4 el motor de la fabrica
+L 0x8FE8 vuelta_mar De la tercera
+C 0x8FE8 coge un tesoro
+C 0x8FEB lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x8FF1 si le toca un enemigo, muere
+C 0x8FF4 si le toca una bomba, muere
+C 0x8FF7 si le toca el vehiculo de lado, muere
+C 0x8FFA lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x9000 balas contra enemigos
+C 0x9003 balas contra bombas
+C 0x9006 bota en el vehiculo
+C 0x9009 saca enemigos
+C 0x900C los pulpos disparan
+C 0x900F gira
+C 0x9012 dispara
+C 0x9015 el retroceso
+C 0x9018 mueve las balas
+C 0x901B mueve los enemigos
+C 0x901E mueve las burbujas
+C 0x9021 mueve el vehiculo
+C 0x9024 mueve los tesoros
+C 0x9027 flota
+C 0x902A bota bajo el barco
+C 0x902D el muelle
+C 0x9030 las explosiones
+C 0x9033 los brillos
+C 0x9036 las burbujas
+C 0x9039 el ruido del disparo
+L 0x903D vuelta_sala De la cuarta
+C 0x903D la oleada
+C 0x9040 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x9046 si le toca un enemigo, muere
+C 0x9049 si le toca una vasija, muere
+C 0x904C lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x9052 balas contra enemigos
+C 0x9055 balas contra vasijas
+C 0x9058 mira si lo rodean
+C 0x905B saca enemigos
+C 0x905E saca vasijas
+C 0x9061 gira
+C 0x9064 dispara
+C 0x9067 el retroceso
+C 0x906A la inercia
+C 0x906D mueve las balas
+C 0x9070 aletean
+C 0x9073 te buscan
+C 0x9076 mueve las vasijas
+C 0x9079 los colores de los marcos
+C 0x907C las explosiones
+C 0x907F los brillos
+C 0x9082 el ruido del disparo
+C 0x9085 la musica
+L 0x9089 muriendo Gira sobre si mismo hasta que acaba la musica
+C 0x9089 hacia donde mira
+C 0x908E hacia donde mira
+L 0x909B otro_paso_del_giro
+C 0x909B el jugador: dibujo
+C 0x90A0 el jugador, el dibujo del segundo sprite
+C 0x90A3 ¿ha acabado la musica?
+L 0x90AA pasando
+C 0x90AA las explosiones
+C 0x90AD ¿ha acabado la musica?
+L 0x90B4 ha_acabado_la_musica
+C 0x90B4 voz A
+L 0x90BC mira_una_voz
+C 0x90BC voz A
+L 0x90C3 calla_el_helicoptero
+C 0x90C3 los cuatro enemigos
+L 0x90C8 mira_si_hay
+C 0x90C8 los cuatro enemigos
+C 0x90C9 CFh: no esta
+L 0x90D3 hay_alguno
+C 0x90D4 si suena algun motor
+B 0x90D8 ===== LOS CHOQUES =====
+L 0x90D8 jugador_con_vasija
+C 0x90D8 el jugador: linea
+C 0x90DC las vasijas de la oleada, o los tesoros del mar
+C 0x90E8 ¿toca a alguno de estos?
+C 0x90EE lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x90F1 la musica de morir
+L 0x90F5 balas_con_vasijas
+C 0x90F5 las cuatro balas
+L 0x90FB una_bala_con_vasijas
+C 0x90FC las vasijas de la oleada, o los tesoros del mar
+C 0x9108 ¿toca a alguno de estos?
+C 0x910D linea
+C 0x9110 columna
+C 0x9113 una explosion de las otras
+C 0x9116 lo quita
+C 0x911A lo quita
+C 0x911E 300 puntos
+C 0x9120 suma puntos, de diez en diez
+C 0x9123 calla el disparo
+C 0x9126 el ruido de la vasija
+L 0x9129 la_bala_siguiente
+C 0x9129 cuatro bytes por sprite
+L 0x9132 jugador_con_enemigo
+C 0x9132 el jugador: linea
+C 0x9136 los cuatro enemigos
+C 0x913A el margen entre jugador y enemigo, de alto
+C 0x913E y de ancho
+C 0x9142 cuantos enemigos
+C 0x9145 ¿toca a alguno de estos?
+C 0x914B lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x914E la musica de morir
+L 0x9152 jugador_con_vehiculo
+C 0x9152 el jugador: linea
+C 0x9156 el vehiculo: cuatro sprites
+C 0x9160 ¿se tocan?
+C 0x9166 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x9169 la musica de morir
+L 0x916D jugador_con_bomba
+C 0x916D el jugador: linea
+C 0x9171 las dos bombas
+C 0x9175 el margen entre jugador y bomba, de alto
+C 0x9179 y de ancho
+C 0x917F ¿toca a alguno de estos?
+C 0x9185 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x9188 la musica de morir
+L 0x918C balas_con_bombas
+C 0x918C las cuatro balas
+L 0x9192 una_bala_con_bombas
+C 0x9193 las dos bombas
+C 0x9197 el margen entre bala y bomba, de alto
+C 0x919B y de ancho
+C 0x91A1 ¿toca a alguno de estos?
+C 0x91A6 linea
+C 0x91A9 columna
+C 0x91AC una explosion de las otras
+C 0x91AF lo quita
+C 0x91B3 lo quita
+C 0x91B7 50 puntos
+C 0x91B9 suma puntos, de diez en diez
+C 0x91BC calla la bomba
+C 0x91BF calla el disparo
+C 0x91C2 la escena: el ruido de darle a una bomba
+L 0x91C5 la_bala_siguiente_2
+C 0x91C5 cuatro bytes por sprite
+L 0x91CE ruido_al_dar_a_una_bomba
+C 0x91CE otro ruido de explosion
+L 0x91D1 ruido_en_el_mar
+L 0x91D4 enemigos_con_bombas Tambien vale que se den entre ellos
+C 0x91D4 los cuatro enemigos
+C 0x91D8 cuantos enemigos
+L 0x91DC un_enemigo_con_bombas
+C 0x91DD las dos bombas
+C 0x91E1 el margen entre enemigo y bomba, de alto
+C 0x91E5 y de ancho
+C 0x91EB ¿toca a alguno de estos?
+C 0x91F0 linea
+C 0x91F3 columna
+C 0x91F6 lo quita
+C 0x91FA el segundo sprite: linea
+C 0x91FE lo quita
+C 0x9202 una explosion
+C 0x9205 100 puntos
+C 0x9207 suma puntos, de diez en diez
+C 0x920A calla la bomba
+C 0x920D ruido de explosion, voz C
+L 0x9210 el_enemigo_siguiente
+C 0x9210 cuatro bytes por sprite
+L 0x9219 balas_con_enemigos
+C 0x9219 las cuatro balas
+L 0x921F una_bala_con_enemigos
+C 0x9220 los cuatro enemigos
+C 0x922A cuantos enemigos
+C 0x922D ¿toca a alguno de estos?
+C 0x9232 linea
+C 0x9235 columna
+C 0x9238 lo quita
+C 0x923C lo quita
+C 0x9240 una explosion
+C 0x9243 color
+C 0x9246 los azules no dan puntos
+C 0x924A 50 puntos
+C 0x924C suma puntos, de diez en diez
+C 0x924F calla el disparo
+L 0x9252 lo_propio_de_la_escena
+C 0x9252 la escena: al darle a un enemigo
+L 0x9255 la_bala_siguiente_3
+C 0x9255 cuatro bytes por sprite
+L 0x925E le_da_al_helicoptero
+C 0x925E el segundo sprite: linea
+C 0x9262 ruido de explosion, voz C
+L 0x9266 le_da_en_la_fabrica El azul no muere: se queda quieto un rato
+C 0x9266 color
+C 0x926D linea
+C 0x9272 la segunda cuenta de los enemigos
+L 0x9277 el_verde_deja_una_recarga
+C 0x9277 deja una recarga
+L 0x927A con_su_ruido
+C 0x927A ruido de explosion, voz C
+L 0x927E le_da_al_pulpo Deja un tesoro
+C 0x927E suelta un tesoro
+C 0x9281 el ruido del pulpo
+L 0x9285 le_da_en_la_sala
+C 0x9285 el ruido del enemigo
+L 0x9289 coge_un_tesoro
+C 0x9289 el jugador: linea
+C 0x928D las vasijas de la oleada, o los tesoros del mar
+C 0x9299 ¿toca a alguno de estos?
+C 0x929D lo quita
+C 0x92A1 800 puntos
+C 0x92A3 suma puntos, de diez en diez
+C 0x92A6 el ruido del tesoro
+C 0x92A9 lo que falta para pasar la escena
+C 0x92AD lo que falta para pasar la escena
+C 0x92B1 colores de los tesoros
+C 0x92B6 el vehiculo: cuatro sprites
+C 0x92BA color
+C 0x92BD el otro sprite: color
+C 0x92C2 aun faltan
+C 0x92C5 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x92CA calla las voces que diga A
+C 0x92CD quita enemigos y bombas
+L 0x92D1 le_da_a_una_pieza
+C 0x92D1 las cuatro balas
+L 0x92D7 una_bala_con_las_piezas
+C 0x92D8 las piezas de la fabrica: linea, columna, dibujo y color
+C 0x92E4 ¿toca a alguno de estos?
+C 0x92EB lo que dura la explosion grande
+C 0x92EE linea
+C 0x92F1 la explosion grande
+C 0x92F4 columna
+C 0x92F7 la explosion grande
+C 0x92FA lo quita
+C 0x92FE lo quita
+C 0x9302 800 puntos
+C 0x9304 suma puntos, de diez en diez
+C 0x930D columna
+C 0x9319 un dibujo en la pantalla
+C 0x931C calla el disparo
+C 0x931F ruido de explosion, voz C
+C 0x9322 lo que falta para pasar la escena
+C 0x9325 lo que falta para pasar la escena
+L 0x932A la_bala_siguiente_4
+C 0x932A cuatro bytes por sprite
+L 0x9333 fabrica_acabada
+C 0x9335 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x933A calla las voces que diga A
+C 0x933D quita enemigos y bombas
+L 0x9341 se_juntan En la sala, si tres enemigos rodean al primero, se dispersan
+C 0x9343 los cuatro enemigos
+C 0x9347 linea
+C 0x934A CFh: no esta
+C 0x934D los cuatro enemigos
+L 0x9353 mira_uno
+C 0x9354 linea
+C 0x9357 CFh: no esta
+C 0x9361 ¿se tocan?
+L 0x9369 el_siguiente
+C 0x9369 cuatro bytes por sprite
+C 0x9375 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0x9378 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+B 0x937B ===== EL JUGADOR =====
+L 0x937B gira_el_jugador
+C 0x937B la palanca
+C 0x937E palanca a direccion
+L 0x9384 busca_la_direccion
+C 0x9389 dos bytes por direccion
+L 0x9390 esa
+L 0x9393 mira_hacia
+C 0x9393 hacia donde mira
+C 0x9396 hacia donde mira
+C 0x9398 hacia donde mira
+C 0x9399 el jugador: dibujo
+C 0x939E el jugador, el dibujo del segundo sprite
+L 0x93AA dispara
+C 0x93AA lo que falta para poder disparar
+C 0x93AE una cuenta atras que se recarga sola
+C 0x93B2 las balas: con que caracter se pintan
+C 0x93B5 no quedan balas
+C 0x93B8 ¿aprieta el boton?
+L 0x93BC sale_un_disparo
+C 0x93BC la escena: el ruido de disparar
+C 0x93BF las cuatro balas
+C 0x93C3 hacia donde va cada bala
+C 0x93C7 cuatro bytes por sprite
+L 0x93CC busca_hueco
+C 0x93CC linea
+C 0x93CF CFh: no esta
+L 0x93DA nueva_bala
+C 0x93DA hacia donde mira
+C 0x93DD hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+C 0x93E0 hacia donde va cada bala
+C 0x93E4 lo que dura una bala
+C 0x93EA cada cuanto se puede disparar
+C 0x93ED lo que falta para poder disparar
+C 0x93F0 y empieza el retroceso
+C 0x93F2 por que paso va el retroceso; 18h, parado
+C 0x93F7 lo que falta para el paso siguiente del retroceso
+C 0x93FA el jugador: linea
+C 0x93FE linea
+C 0x9401 linea
+C 0x9404 columna
+C 0x9407 columna
+C 0x9411 dibujo
+C 0x9416 el otro sprite: dibujo
+C 0x9419 la escena: gastar una bala
+L 0x941C disparo_en_el_aire
+L 0x941F disparo_en_el_agua
+L 0x9422 gasta_bala
+C 0x9422 las balas: cuantas quedan
+C 0x9426 una cuenta atras que se recarga sola
+C 0x9429 las balas: cuantas quedan
+C 0x942C las balas: con que caracter se pintan
+C 0x9431 las balas: con que caracter se pintan
+C 0x9434 las balas: con que caracter se pintan
+C 0x943A el ruido de la ultima bala
+L 0x9440 pinta_las_balas
+C 0x9440 fila 21, columna 13
+C 0x9447 direccion de la VRAM, para escribir
+C 0x944B un byte a la VRAM
+L 0x944E no_gasta En la sala no se acaban
+L 0x944F mueve_balas
+C 0x944F las cuatro balas
+C 0x9453 hacia donde va cada bala
+L 0x9459 una_bala
+C 0x945A linea
+C 0x945D CFh: no esta
+C 0x9461 una bala
+L 0x9464 la_siguiente_bala
+C 0x9464 cuatro bytes por sprite
+L 0x946F corre_la_bala
+C 0x9474 lo quita
+L 0x9479 hacia_donde
+C 0x9479 lo que corre una bala
+C 0x947D hacia donde va cada bala
+L 0x9489 sube
+C 0x9489 la escena: ¿topa la bala?
+C 0x948E linea
+L 0x9494 baja
+C 0x9494 la escena: ¿topa la bala?
+C 0x9499 linea
+L 0x949F de_lado
+L 0x94A3 hacia_la_izquierda
+C 0x94A3 la escena: ¿topa la bala?
+C 0x94A8 columna
+L 0x94AE hacia_la_derecha
+C 0x94AE la escena: ¿topa la bala?
+C 0x94B3 columna
+L 0x94B9 llega_a_la_pared
+C 0x94B9 la escena: si la bala llega a la pared de la derecha
+L 0x94BC fuera_la_bala
+C 0x94BC lo quita
+L 0x94C1 golpea_la_puerta Cada bala deshace un punto de la pared, en toda su altura
+C 0x94C9 linea
+L 0x94CF que_caracter_es
+C 0x94D1 linea
+C 0x94D7 tres alturas de pared
+L 0x94DA deshace
+C 0x94DA 100 puntos
+C 0x94DC suma puntos, de diez en diez
+C 0x94E7 una explosion
+C 0x94EA otro ruido de explosion
+C 0x94ED calla el disparo
+C 0x950C direccion de la VRAM, para leer
+C 0x950F un byte de la VRAM
+L 0x9515 busca_el_punto
+C 0x951E no queda pared: por ahi sale
+C 0x9520 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x9525 calla las voces que diga A
+C 0x9528 quita enemigos y bombas
+C 0x952D fila 5, columna 29
+C 0x9530 direccion de la VRAM, para escribir
+C 0x9533 un byte a la VRAM
+C 0x9535 fila 6, columna 29
+C 0x9538 direccion de la VRAM, para escribir
+C 0x953B un byte a la VRAM
+C 0x953D fila 7, columna 29
+C 0x9540 direccion de la VRAM, para escribir
+C 0x9543 un byte a la VRAM
+C 0x9547 lo que dura la explosion grande
+C 0x954C la explosion grande
+C 0x9551 la explosion grande
+L 0x9555 borra_el_punto
+C 0x955A direccion de la VRAM, para escribir
+C 0x955D un byte a la VRAM
+C 0x9560 un byte a la VRAM
+L 0x9563 no_hace_nada
+L 0x9564 mira_si_topa
+C 0x9564 la escena: si la bala topa
+L 0x9567 topa_con_el_borde
+C 0x9569 donde se acaba el camino de las balas
+C 0x9570 donde se acaba el camino de las balas
+C 0x9575 donde se acaba el camino de las balas
+C 0x957D donde se acaba el camino de las balas
+C 0x9582 donde se acaba el camino de las balas
+L 0x958B topa
+L 0x9590 topa_con_una_pared
+C 0x9594 que caracter hay ahi
+C 0x959E los primeros caracteres son aire
+L 0x95A7 retroceso El disparo empuja hacia atras: es la unica manera de moverse por el aire
+C 0x95A7 por que paso va el retroceso; 18h, parado
+C 0x95AA por que paso va el retroceso; 18h, parado
+C 0x95AB ya se ha parado
+C 0x95B2 hacia donde mira
+C 0x95B5 el jugador: dibujo
+C 0x95BA el jugador, el dibujo del segundo sprite
+L 0x95BD un_paso_del_retroceso
+C 0x95BD lo que falta para el paso siguiente del retroceso
+C 0x95C1 lo que falta para el paso siguiente del retroceso
+C 0x95C5 la tabla del retroceso
+C 0x95D2 lo que falta para el paso siguiente del retroceso
+C 0x95D5 dos bytes por paso
+C 0x95DA la escena: el retroceso
+L 0x95DD empuja_en_el_aire
+C 0x95DD el jugador: linea
+C 0x95E1 hasta donde puede ir el jugador
+C 0x95E5 hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0x95F1 empuja_hacia_abajo
+C 0x95F1 linea
+C 0x95F4 hasta donde puede ir el jugador
+C 0x95F8 linea
+C 0x95FB el otro sprite: linea
+L 0x9601 empuja_hacia_arriba
+C 0x9601 linea
+C 0x960A la escena, desde 0; las cuatro se repiten
+C 0x9610 por arriba del todo se muere, menos en la primera escena
+C 0x9612 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+C 0x9615 la musica de morir
+L 0x9619 sube_uno
+C 0x9619 linea
+C 0x961C el otro sprite: linea
+L 0x9622 empuja_de_lado
+C 0x9623 si esta en el suelo
+L 0x962E a_la_derecha
+C 0x962E columna
+C 0x9631 hasta donde puede ir el jugador
+C 0x9635 columna
+C 0x9638 el otro sprite: columna
+L 0x963E a_la_izquierda
+C 0x963E columna
+C 0x9641 hasta donde puede ir el jugador
+C 0x9645 columna
+C 0x9648 el otro sprite: columna
+L 0x964E empuja_en_la_fabrica Mirando las paredes
+C 0x964E el jugador: linea
+C 0x9652 hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0x965E baja_uno
+C 0x965E ¿hay suelo?
+C 0x9662 linea
+C 0x9665 el otro sprite: linea
+L 0x966B sube_uno_2
+C 0x966B ¿hay algo encima?
+C 0x9670 linea
+C 0x9673 el otro sprite: linea
+L 0x9679 de_lado_2
+C 0x967A si esta en el suelo
+L 0x9685 derecha_2
+C 0x9685 ¿hay algo a la derecha?
+C 0x968A columna
+C 0x968D el otro sprite: columna
+L 0x9693 izquierda_2
+C 0x9693 ¿hay algo a la izquierda?
+C 0x9698 columna
+C 0x969B el otro sprite: columna
+L 0x96A1 se_para
+C 0x96A3 por que paso va el retroceso; 18h, parado
+C 0x96A6 hacia donde mira
+C 0x96A9 el jugador: dibujo
+C 0x96AE el jugador, el dibujo del segundo sprite
+L 0x96B2 empuja_en_la_sala
+B 0x96B5 ===== LOS ENEMIGOS =====
+L 0x96B5 saca_enemigos
+C 0x96B5 lo que falta para pasar la escena
+C 0x96BB la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0x96C1 la cuenta para sacar enemigos
+C 0x96C5 una cuenta atras que se recarga sola
+C 0x96C9 los cuatro enemigos
+C 0x96CD como va cada enemigo: bit 0, hacia la izquierda
+C 0x96D1 cuatro bytes por sprite
+C 0x96D4 cuantos enemigos
+L 0x96D8 busca_sitio
+C 0x96D8 linea
+C 0x96DB CFh: no esta
+L 0x96E6 lo_saca
+C 0x96E6 la escena: sacar un enemigo
+L 0x96E9 saca_helicoptero
+C 0x96E9 alturas escena 1
+C 0x96EC una altura al azar
+C 0x96EF linea
+C 0x96F2 el segundo sprite: linea
+C 0x96F5 como va cada enemigo: bit 0, hacia la izquierda
+C 0x96F9 como va cada enemigo: bit 0, hacia la izquierda
+C 0x96FD columna
+C 0x9701 dibujo
+C 0x9705 color
+C 0x9709 el segundo sprite: columna
+C 0x970D el segundo sprite: dibujo
+C 0x9711 el segundo sprite: color
+C 0x9715 un numero de la lista del azar
+C 0x9718 a cara o cruz, de que lado
+C 0x971B como va cada enemigo: bit 0, hacia la izquierda
+C 0x971F como va cada enemigo: bit 0, hacia la izquierda
+C 0x9723 columna
+C 0x9727 dibujo
+C 0x972B color
+C 0x972F el segundo sprite: columna
+C 0x9733 el segundo sprite: dibujo
+C 0x9737 el segundo sprite: color
+L 0x973C saca_en_la_fabrica
+C 0x973E el ruido al salir
+C 0x9743 por la puerta de arriba
+C 0x9747 columna
+C 0x974B un numero de la lista del azar
+C 0x9753 el color del aviso de la fabrica
+C 0x975A o por la de abajo
+C 0x975E columna
+L 0x9762 hacia_donde_sale
+C 0x9762 un numero de la lista del azar
+C 0x9775 columna
+C 0x9778 el jugador: columna
+C 0x977C hacia que lado sale
+L 0x9780 saca_pulpo
+C 0x9780 alturas escena 3
+C 0x9783 una altura al azar
+C 0x9799 un numero de la lista del azar
+L 0x97B0 saca_en_la_sala
+C 0x97B0 alturas escena 4
+C 0x97B3 una altura al azar
+C 0x97C7 el jugador: columna
+L 0x97D9 mueve_enemigos De dos en dos, cada pareja a su paso
+C 0x97D9 la cuenta del aleteo de los enemigos
+C 0x97DD los cuatro enemigos
+C 0x97E3 cambia de dibujo a los enemigos
+C 0x97E6 la segunda cuenta de los enemigos
+C 0x97EA una cuenta atras que se recarga sola
+C 0x97EF los cuatro enemigos
+C 0x97F3 como va cada enemigo: bit 0, hacia la izquierda
+C 0x97F7 una pareja
+L 0x97FA la_otra_pareja
+C 0x97FA la cuenta del segundo par de enemigos
+C 0x97FE una cuenta atras que se recarga sola
+C 0x9802 los cuatro enemigos
+C 0x9806 como va cada enemigo: bit 0, hacia la izquierda
+C 0x980A una pareja
+L 0x980E una_pareja
+L 0x9810 un_enemigo
+C 0x9810 linea
+C 0x9813 CFh: no esta
+C 0x9817 la escena: mover un enemigo
+L 0x981A el_siguiente_enemigo
+C 0x981E el segundo de cada pareja
+L 0x9826 helicoptero De lado a lado, sin cambiar de altura
+C 0x9826 como va cada enemigo: bit 0, hacia la izquierda
+C 0x982A hacia la derecha
+C 0x982D como va cada enemigo: bit 0, hacia la izquierda
+C 0x9831 hacia la izquierda
+L 0x9835 robot_de_la_fabrica
+C 0x9835 como va cada enemigo: bit 0, hacia la izquierda
+C 0x9839 baja
+C 0x983C como va cada enemigo: bit 0, hacia la izquierda
+C 0x9840 sube
+C 0x9847 como va cada enemigo: bit 0, hacia la izquierda
+C 0x984B como va cada enemigo: bit 0, hacia la izquierda
+C 0x984F hacia la derecha
+C 0x9852 como va cada enemigo: bit 0, hacia la izquierda
+C 0x9856 hacia la izquierda
+L 0x985A sube_y_baja
+C 0x985A lo sube o lo baja
+C 0x985D como va cada enemigo: bit 0, hacia la izquierda
+C 0x9861 hacia la derecha
+C 0x9864 como va cada enemigo: bit 0, hacia la izquierda
+C 0x9868 hacia la izquierda
+L 0x986C a_la_derecha_2
+C 0x986C en los colores de los caracteres
+C 0x9872 mira si pasa del borde
+C 0x9875 columna
+L 0x9879 a_la_izquierda_2
+C 0x987F mira si pasa del borde
+C 0x9882 columna
+L 0x9886 robot_a_la_derecha
+C 0x9886 columna
+C 0x988F ¿hay pared a la derecha?
+C 0x9894 no hay pared: sigue
+L 0x989E robot_a_la_izquierda
+C 0x98A7 ¿hay pared a la izquierda?
+C 0x98AC no hay pared: sigue
+L 0x98B6 robot_baja
+C 0x98BC ¿hay algo debajo?
+C 0x98C1 hay algo debajo
+L 0x98CF pisa_suelo
+C 0x98D8 el jugador: columna
+C 0x98DB hacia que lado sale
+L 0x98DE anda_por_el
+L 0x98E1 mira_si_ha_llegado
+C 0x98E7 el jugador: linea
+C 0x98EC ¿ha pasado de tu altura?
+L 0x98FE sigue_bajando
+L 0x990C robot_sube
+C 0x9912 ¿hay algo encima?
+C 0x9917 hay algo encima
+L 0x9925 topa_arriba
+C 0x992E el jugador: columna
+C 0x9931 hacia que lado sale
+L 0x9934 anda_por_debajo
+L 0x9937 mira_si_ha_subido
+C 0x993D el jugador: linea
+C 0x9942 ¿ha pasado de tu altura?
+L 0x9954 sigue_subiendo
+L 0x9962 mueve_el_vehiculo Va siempre a ponerse debajo del jugador
+C 0x9962 la cuenta del vehiculo
+C 0x9966 el vehiculo: cuatro sprites
+C 0x996C cambia de dibujo a los enemigos
+C 0x996F lo deprisa que va el vehiculo
+C 0x9973 una cuenta atras que se recarga sola
+C 0x9977 el jugador: columna
+C 0x997F el vehiculo: cuatro sprites
+C 0x9985 columna
+C 0x998E columna
+C 0x9991 hasta donde va el vehiculo
+C 0x9994 hasta donde va el vehiculo
+C 0x9996 columna
+C 0x9999 el otro sprite: columna
+C 0x999C el segundo sprite: columna
+C 0x999F el cuarto sprite: columna
+L 0x99A3 vehiculo_a_la_izquierda
+C 0x99A3 columna
+C 0x99A9 columna
+C 0x99AC el otro sprite: columna
+C 0x99AF el segundo sprite: columna
+C 0x99B2 el cuarto sprite: columna
+L 0x99B6 inercia En la sala no hay nada que frene
+C 0x99B6 por que paso va el retroceso; 18h, parado
+L 0x99BE empuja_y_rebota
+C 0x99BE el jugador: linea
+C 0x99C2 hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0x99CE baja_2
+C 0x99CE linea
+C 0x99D5 linea
+C 0x99D8 el otro sprite: linea
+L 0x99DE sube_2
+C 0x99DE linea
+C 0x99E5 linea
+C 0x99E8 el otro sprite: linea
+L 0x99EE de_lado_3
+L 0x99F2 derecha_3
+C 0x99F2 columna
+C 0x99F9 columna
+C 0x99FC el otro sprite: columna
+L 0x9A02 izquierda_3
+C 0x9A02 columna
+C 0x9A09 columna
+C 0x9A0C el otro sprite: columna
+L 0x9A12 rebota_abajo
+L 0x9A16 rebota_arriba
+L 0x9A1A rebota_a_la_derecha
+L 0x9A1E rebota_a_la_izquierda
+L 0x9A20 otra_direccion
+C 0x9A20 hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0x9A24 mira_el_suelo
+C 0x9A28 que caracter hay ahi
+C 0x9A2F un byte de la VRAM
+C 0x9A35 si esta en el suelo
+L 0x9A3A cae
+C 0x9A3A si esta en el suelo
+C 0x9A43 si esta en el suelo
+C 0x9A46 por que paso va el retroceso; 18h, parado
+L 0x9A4B se_separa_del_suelo
+C 0x9A55 una espera al caer
+L 0x9A58 fin_del_suelo
+L 0x9A5A suma_puntos A, cuantos dieces
+L 0x9A5D uno_mas
+C 0x9A5D donde estan sus puntos
+L 0x9A60 una_cifra
+C 0x9A62 pasa de nueve: me llevo una
+C 0x9A66 el cero, en letra
+L 0x9A6B hasta_acabar
+L 0x9A70 aletea
+C 0x9A70 una cuenta atras que se recarga sola
+C 0x9A74 cuatro bytes por sprite
+L 0x9A77 cambia_un_dibujo
+L 0x9A83 al_reves
+L 0x9A87 el_siguiente_dibujo
+L 0x9A8C se_pasa_del_borde Entre una columna y su vecina del otro lado
+C 0x9A99 lo quita
+L 0x9A9E entra
+L 0x9AA8 sale_por_el_borde
+C 0x9AAD se ha pasado: la otra mitad
+L 0x9AB5 mira_si_pisa
+C 0x9AB5 el jugador: linea
+C 0x9AB9 ¿hay suelo?
+L 0x9ABD entre_margenes
+C 0x9ABD cuanto se separan
+C 0x9AC0 por debajo del menor
+C 0x9AC4 cuanto se separan
+C 0x9AC7 por encima del mayor
+C 0x9ACA si
+L 0x9ACD no_esta
+L 0x9AD0 diferencia
+C 0x9ADC el margen es negativo
+L 0x9ADE resta
+C 0x9AE4 linea
+L 0x9AEB se_tocan De alto y de ancho
+C 0x9AF0 ¿esta entre los dos margenes?
+C 0x9AFA ¿esta entre los dos margenes?
+L 0x9AFD ya_se_sabe
+L 0x9B02 hay_suelo Tres puntos debajo de los pies
+C 0x9B06 que caracter hay ahi
+C 0x9B10 que caracter hay ahi
+C 0x9B1A que caracter hay ahi
+L 0x9B1F hay_suelo_fin
+L 0x9B21 peso_en_la_fabrica
+C 0x9B21 hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+C 0x9B28 por que paso va el retroceso; 18h, parado
+C 0x9B2E la cuenta de la caida
+C 0x9B32 una cuenta atras que se recarga sola
+C 0x9B36 si esta en el suelo
+C 0x9B3C una espera al caer
+C 0x9B44 una espera al caer
+L 0x9B48 cae_uno
+C 0x9B48 el jugador: linea
+C 0x9B4C ¿hay algo debajo?
+C 0x9B51 linea
+C 0x9B54 el otro sprite: linea
+L 0x9B58 llega_al_suelo
+C 0x9B5A por que paso va el retroceso; 18h, parado
+C 0x9B5D hacia donde mira
+C 0x9B62 hacia donde mira
+C 0x9B67 dibujo
+C 0x9B6C el otro sprite: dibujo
+C 0x9B72 que caracter hay ahi
+L 0x9B77 se_queda_encima
+C 0x9B77 linea
+C 0x9B7A el otro sprite: linea
+C 0x9B85 hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0x9B89 mira_a_la_izquierda
+C 0x9B8B hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0x9B8F sprites_a_la_vram Los del jugador siempre delante; los demas empiezan cada vez por uno distinto
+C 0x9B92 el jugador: linea
+C 0x9B98 copia a la VRAM
+C 0x9B9B el estado del chip de video
+C 0x9B9E ¿habia mas de cuatro en una linea?
+C 0x9BA7 por que sprite se empieza, para repartir el parpadeo
+L 0x9BAA busca_por_donde_empezar
+C 0x9BAC veintisiete sprites
+L 0x9BB2 uno_menos
+C 0x9BB4 por que sprite se empieza, para repartir el parpadeo
+L 0x9BB7 copia_los_demas
+C 0x9BBA direccion de la VRAM, para escribir
+C 0x9BBD por que sprite se empieza, para repartir el parpadeo
+L 0x9BC4 un_sprite_de_los_demas
+C 0x9BC4 las dos recargas, o el muelle
+C 0x9BCD copia a la VRAM, desde donde estaba
+L 0x9BD8 el_que_sigue
+L 0x9BDC recargas Duran un rato y se van
+C 0x9BDC las dos recargas, o el muelle
+C 0x9BE0 lo que dura cada recarga
+L 0x9BE6 una_recarga
+C 0x9BE6 lo que dura cada recarga
+C 0x9BEB aparece
+C 0x9BF2 lo que dura cada recarga
+C 0x9BF7 lo quita
+L 0x9BFB sigue_la_recarga
+C 0x9BFD lo anima
+C 0x9C04 cuatro bytes por sprite
+L 0x9C0C aparece_la_recarga
+C 0x9C0D color
+C 0x9C10 linea
+C 0x9C13 color
+L 0x9C19 el_muelle Va con el vehiculo
+C 0x9C19 las dos recargas, o el muelle
+C 0x9C1D el vehiculo: cuatro sprites
+C 0x9C22 columna
+L 0x9C25 anima_el_muelle
+C 0x9C25 la cuenta del muelle
+C 0x9C29 una cuenta atras que se recarga sola
+C 0x9C2D el dibujo del muelle
+C 0x9C31 una cuenta atras que se recarga sola
+C 0x9C40 dibujo
+L 0x9C44 se_puede_pisar
+C 0x9C46 aire
+L 0x9C54 letra_a_letra
+C 0x9C57 o cualquiera de las letras
+L 0x9C5A es_pared
+C 0x9C5C aire
+C 0x9C60 ladrillos
+L 0x9C6C explosiones
+C 0x9C6C la explosion grande
+C 0x9C70 lo que dura la explosion grande
+C 0x9C79 un paso de la explosion
+C 0x9C7C las tres explosiones de los enemigos
+C 0x9C80 lo que dura cada explosion
+L 0x9C85 explosion_de_enemigo
+C 0x9C8C un paso de la explosion
+C 0x9C90 cuatro bytes por sprite
+C 0x9C98 las otras tres explosiones
+C 0x9C9C lo que dura cada explosion de las otras
+L 0x9CA1 explosion_de_bomba
+C 0x9CA8 un paso de la explosion
+C 0x9CAC cuatro bytes por sprite
+L 0x9CB5 un_paso_de_explosion Cuatro dibujos, de diez en diez
+C 0x9CB8 no hay ninguna
+C 0x9CBC el primer dibujo
+C 0x9CC1 el segundo
+C 0x9CC6 el tercero
+C 0x9CCB el cuarto
+C 0x9CD1 lo quita
+L 0x9CD6 primer_dibujo
+C 0x9CD7 dibujo
+L 0x9CDC segundo_dibujo
+C 0x9CDD dibujo
+L 0x9CE2 tercer_dibujo
+C 0x9CE3 dibujo
+L 0x9CE8 cuarto_dibujo
+C 0x9CE9 dibujo
+L 0x9CEE flota En el mar no se cae: se sube
+C 0x9CEE hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+C 0x9CF5 por que paso va el retroceso; 18h, parado
+C 0x9CFB la cuenta de la caida
+C 0x9CFF una cuenta atras que se recarga sola
+C 0x9D03 el jugador: linea
+C 0x9D07 linea
+C 0x9D0A el otro sprite: linea
+L 0x9D0E colores_de_la_sala
+C 0x9D0E la cuenta de los colores de la sala
+C 0x9D12 una cuenta atras que se recarga sola
+C 0x9D16 el color de un marco
+C 0x9D1A en los colores de los caracteres
+C 0x9D1D un marco
+C 0x9D20 el color del otro
+C 0x9D24 en los colores de los caracteres
+C 0x9D27 un marco
+L 0x9D2B pinta_un_marco
+C 0x9D2B una cuenta atras que se recarga sola
+C 0x9D2E colores de los marcos
+L 0x9D3C un_tercio
+L 0x9D43 un_caracter
+C 0x9D44 direccion de la VRAM, para escribir
+C 0x9D47 ocho lineas
+C 0x9D49 llena
+L 0x9D59 brillo_de_las_barras
+C 0x9D59 la cuenta de los brillos de las barras
+C 0x9D5D una cuenta atras que se recarga sola
+C 0x9D61 fila 21, columna 2
+C 0x9D67 el brillo de una barra
+C 0x9D6A la escena: el brillo de la barra de saltos
+L 0x9D6D brillo_de_la_puerta
+C 0x9D6D la escena, desde 0; las cuatro se repiten
+C 0x9D73 fila 0, columna 2
+C 0x9D79 el brillo de una barra
+L 0x9D7C nada
+L 0x9D7D corre_el_brillo
+C 0x9D7D direccion de la VRAM, para leer
+C 0x9D80 un byte de la VRAM
+L 0x9D8A el_siguiente_color
+C 0x9D8B direccion de la VRAM, para escribir
+C 0x9D8E un byte a la VRAM
+L 0x9D94 robots_en_los_huecos A veces suben por donde no hay suelo
+C 0x9D94 los cuatro enemigos
+C 0x9D98 como va cada enemigo: bit 0, hacia la izquierda
+C 0x9D9C cuatro bytes por sprite
+L 0x9DA0 un_robot
+C 0x9DA0 linea
+C 0x9DA7 columna
+L 0x9DBA uno_de_los_huecos
+C 0x9DBA un numero de la lista del azar
+C 0x9DC2 como va cada enemigo: bit 0, hacia la izquierda
+L 0x9DC6 otro_robot
+L 0x9DCD peso_en_el_aire
+C 0x9DCD hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+C 0x9DD4 por que paso va el retroceso; 18h, parado
+C 0x9DDA la cuenta de la caida
+C 0x9DDE una cuenta atras que se recarga sola
+C 0x9DE2 el jugador: linea
+C 0x9DE6 linea
+C 0x9DEC linea
+C 0x9DEF el otro sprite: linea
+L 0x9DF3 mira_si_esta_en_tierra
+C 0x9DF3 si esta en el suelo
+C 0x9DF6 si esta en el suelo
+C 0x9DF8 el jugador: linea
+C 0x9DFE si esta en el suelo
+L 0x9E01 mueve_burbujas
+C 0x9E01 las dos bombas
+C 0x9E05 la velocidad de cada bomba
+C 0x9E0B cuatro bytes por sprite
+L 0x9E0E una_burbuja
+C 0x9E0E linea
+C 0x9E11 CFh: no esta
+C 0x9E15 lo sube o lo baja
+C 0x9E18 columna
+C 0x9E1B la velocidad de cada bomba
+C 0x9E1F a la derecha
+C 0x9E22 la velocidad de cada bomba
+C 0x9E26 a la izquierda
+L 0x9E29 la_otra_burbuja
+L 0x9E30 burbuja_a_la_derecha
+C 0x9E34 columna
+L 0x9E38 burbuja_a_la_izquierda
+C 0x9E3C columna
+L 0x9E40 se_va
+C 0x9E40 lo quita
+L 0x9E45 los_pulpos_disparan Al llegar a la pared
+C 0x9E45 los cuatro enemigos
+C 0x9E49 como va cada enemigo: bit 0, hacia la izquierda
+C 0x9E4D cuatro bytes por sprite
+L 0x9E52 un_pulpo
+C 0x9E52 linea
+C 0x9E55 CFh: no esta
+C 0x9E59 color
+C 0x9E60 columna
+C 0x9E63 como va cada enemigo: bit 0, hacia la izquierda
+C 0x9E67 si ha llegado desde la izquierda
+C 0x9E6A como va cada enemigo: bit 0, hacia la izquierda
+C 0x9E6E o desde la derecha
+L 0x9E71 el_otro_pulpo
+L 0x9E78 desde_la_izquierda
+L 0x9E7F desde_la_derecha
+L 0x9E84 sale_una_burbuja
+C 0x9E89 las dos bombas
+C 0x9E8D la velocidad de cada bomba
+C 0x9E91 cuantas bombas puede haber
+L 0x9E95 busca_burbuja
+C 0x9E95 linea
+C 0x9E98 CFh: no esta
+L 0x9EA4 esta_burbuja
+C 0x9EA4 linea
+C 0x9EA7 columna
+C 0x9EAA la velocidad de cada bomba
+L 0x9EAD fin_de_la_burbuja
+L 0x9EB3 mira_a_la_derecha
+C 0x9EB7 que caracter hay ahi
+C 0x9EBA ¿se puede pisar?
+C 0x9EC2 que caracter hay ahi
+C 0x9EC5 ¿se puede pisar?
+C 0x9ECD que caracter hay ahi
+C 0x9ED0 ¿se puede pisar?
+L 0x9ED3 mira_a_la_derecha_fin
+L 0x9ED5 pared_a_la_derecha
+C 0x9ED9 que caracter hay ahi
+C 0x9EDC ¿es pared?
+C 0x9EE4 que caracter hay ahi
+C 0x9EE7 ¿es pared?
+C 0x9EEF que caracter hay ahi
+C 0x9EF2 ¿es pared?
+L 0x9EF5 pared_a_la_derecha_fin
+L 0x9EF7 que_hay_ahi B, puntos hacia abajo; C, puntos a la derecha
+C 0x9EFA entre ocho
+C 0x9F04 por 32
+C 0x9F0A entre ocho
+C 0x9F16 fila 0, columna 0
+C 0x9F1A direccion de la VRAM, para leer
+C 0x9F1D un byte de la VRAM
+L 0x9F22 mueve_bombas Con su velocidad, de lado y hacia abajo
+C 0x9F22 las dos bombas
+C 0x9F26 la velocidad de cada bomba
+L 0x9F2C una_bomba
+C 0x9F2C linea
+C 0x9F2F CFh: no esta
+C 0x9F33 la velocidad de cada bomba
+C 0x9F37 linea
+C 0x9F3A la velocidad de cada bomba
+C 0x9F3D columna
+C 0x9F41 columna
+C 0x9F45 en los colores de los caracteres
+L 0x9F4F mira_hasta_donde
+C 0x9F50 deja de caer
+C 0x9F55 fuera la bomba
+L 0x9F58 la_otra_bomba
+C 0x9F58 cuatro bytes por sprite
+L 0x9F62 bomba_fuera
+C 0x9F62 lo quita
+L 0x9F67 deja_de_caer Y va el doble de deprisa
+C 0x9F67 la velocidad de cada bomba
+C 0x9F6B la velocidad de cada bomba
+C 0x9F6F la velocidad de cada bomba
+L 0x9F73 bombas_te_buscan
+C 0x9F73 la cuenta de los enemigos
+C 0x9F77 una cuenta atras que se recarga sola
+C 0x9F7B el jugador: linea
+C 0x9F7F las dos bombas
+C 0x9F83 cuatro bytes por sprite
+L 0x9F88 una_bomba_te_busca
+C 0x9F88 linea
+C 0x9F8B CFh: no esta
+C 0x9F8F linea
+C 0x9F95 linea
+L 0x9F9A bomba_sube
+C 0x9F9A linea
+L 0x9F9D la_otra_te_busca
+L 0x9FA2 los_helicopteros_disparan Al llegar a la pared, desde la segunda vuelta
+C 0x9FA2 la escena, desde 0; las cuatro se repiten
+C 0x9FA8 los cuatro enemigos
+C 0x9FAC como va cada enemigo: bit 0, hacia la izquierda
+L 0x9FB2 un_helicoptero
+C 0x9FB2 linea
+C 0x9FB5 CFh: no esta
+C 0x9FB9 color
+C 0x9FC2 columna
+C 0x9FC5 como va cada enemigo: bit 0, hacia la izquierda
+C 0x9FCC como va cada enemigo: bit 0, hacia la izquierda
+L 0x9FD3 el_otro_helicoptero
+C 0x9FD5 cuatro bytes por sprite
+L 0x9FDD misil_a_la_derecha
+C 0x9FE3 el ruido del misil
+C 0x9FE9 empieza en la columna 20, y hacia la derecha
+L 0x9FF0 misil_a_la_izquierda
+C 0x9FF6 el ruido del misil
+C 0x9FFC empieza en la 236, y hacia la izquierda
+L 0xA001 sale_un_misil
+C 0xA007 las dos bombas
+C 0xA00B la velocidad de cada bomba
+C 0xA00F cuantas bombas puede haber
+L 0xA013 busca_misil
+C 0xA013 linea
+C 0xA016 CFh: no esta
+C 0xA01A cuatro bytes por sprite
+L 0xA026 este_misil
+C 0xA027 la velocidad de cada bomba
+C 0xA02B la velocidad de cada bomba
+C 0xA02E linea
+C 0xA031 columna
+C 0xA034 dibujo
+L 0xA037 fin_del_misil
+L 0xA03D mueve_vasijas
+C 0xA03D los mueve
+C 0xA040 los mueve
+L 0xA044 saca_vasijas
+C 0xA044 lo que falta para la oleada
+C 0xA04A la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA04D la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA050 la cuenta de las vasijas
+C 0xA054 una cuenta atras que se recarga sola
+C 0xA058 las vasijas de la oleada, o los tesoros del mar
+C 0xA05C como va cada vasija o tesoro
+C 0xA060 cuatro bytes por sprite
+L 0xA065 busca_vasija
+C 0xA065 linea
+C 0xA068 CFh: no esta
+L 0xA073 esta_vasija
+C 0xA073 alturas de la oleada
+C 0xA076 una altura al azar
+C 0xA079 linea
+C 0xA07C columna
+C 0xA080 dibujo
+C 0xA084 color
+C 0xA088 como va cada vasija o tesoro
+C 0xA08C la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA092 columna
+C 0xA096 dibujo
+C 0xA09A color
+C 0xA09E como va cada vasija o tesoro
+L 0xA0A3 la_oleada
+C 0xA0A3 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA0A7 lo que falta para la oleada
+C 0xA0AF lo que falta para la oleada
+C 0xA0B2 a los 512, empieza
+C 0xA0B8 aun no
+C 0xA0B9 la musica de la oleada
+C 0xA0BC colores de la oleada
+C 0xA0C1 lo que falta para pasar la escena
+C 0xA0C7 las vasijas de la oleada, o los tesoros del mar
+C 0xA0CB color
+C 0xA0CE el otro sprite: color
+C 0xA0D1 el segundo sprite: color
+C 0xA0D4 el cuarto: color
+C 0xA0D7 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA0DB la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA0DF la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA0E3 un numero de la lista del azar
+C 0xA0E9 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+L 0xA0EE quedan_vasijas
+C 0xA0EE las vasijas de la oleada, o los tesoros del mar
+C 0xA0F1 cuatro bytes por sprite
+L 0xA0F6 mira_vasija
+C 0xA0F6 las vasijas de la oleada, o los tesoros del mar
+C 0xA0F7 CFh: no esta
+C 0xA0FD la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA101 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA108 lo que falta para la oleada
+C 0xA10B lo que falta para pasar la escena
+C 0xA10E lo que falta para pasar la escena
+C 0xA110 la ultima: sala acabada
+C 0xA112 lo que esta haciendo: 0, jugar; 2, morir; 3, pasar; AAh, la portada; BBh, el letrero de antes
+L 0xA116 aletean_los_de_la_sala
+C 0xA116 la cuenta del aleteo de los enemigos
+C 0xA11A los cuatro enemigos
+C 0xA120 cambia de dibujo a los enemigos
+L 0xA124 deja_recarga
+C 0xA126 las dos recargas, o el muelle
+C 0xA12A lo que dura cada recarga
+C 0xA12E cuatro bytes por sprite
+L 0xA133 busca_recarga
+C 0xA133 linea
+C 0xA136 CFh: no esta
+C 0xA13A lo que dura cada recarga
+C 0xA13E color
+C 0xA141 columna
+L 0xA147 la_otra_recarga
+L 0xA150 enemigos_te_buscan
+C 0xA150 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA158 la cuenta de los enemigos
+C 0xA15C una cuenta atras que se recarga sola
+C 0xA161 el jugador: linea
+C 0xA165 los cuatro enemigos
+C 0xA169 cambian de altura
+L 0xA16C te_buscan_de_lado
+C 0xA16C la segunda cuenta de los enemigos
+C 0xA170 una cuenta atras que se recarga sola
+C 0xA174 el jugador: linea
+C 0xA178 los cuatro enemigos
+C 0xA17C y de columna
+L 0xA180 cambian_de_altura
+L 0xA182 uno_cambia_de_altura
+C 0xA182 linea
+C 0xA185 CFh: no esta
+C 0xA18B linea
+C 0xA190 linea
+C 0xA199 linea
+L 0xA19E uno_sube
+C 0xA19E linea
+L 0xA1A1 otro_de_altura
+C 0xA1A1 cuatro bytes por sprite
+L 0xA1A9 cambian_de_columna
+L 0xA1AB uno_de_columna
+C 0xA1AB linea
+C 0xA1AE CFh: no esta
+C 0xA1B4 columna
+C 0xA1B9 columna
+C 0xA1C2 columna
+L 0xA1C7 uno_a_la_izquierda
+C 0xA1C7 columna
+L 0xA1CA otro_de_columna
+C 0xA1CA cuatro bytes por sprite
+L 0xA1D2 se_dispersan Cada uno hacia una esquina
+C 0xA1D2 los cuatro enemigos
+C 0xA1D8 cuatro bytes por sprite
+C 0xA1DB linea
+C 0xA1DE CFh: no esta
+C 0xA1E2 linea
+C 0xA1E5 columna
+C 0xA1E8 ¿ha salido?
+L 0xA1EB el_segundo_se_va
+C 0xA1ED linea
+C 0xA1F0 CFh: no esta
+C 0xA1F4 linea
+C 0xA1F7 columna
+C 0xA1FA ¿ha salido?
+L 0xA1FD el_tercero_se_va
+C 0xA1FF linea
+C 0xA202 CFh: no esta
+C 0xA206 linea
+C 0xA209 columna
+C 0xA20C ¿ha salido?
+L 0xA20F el_cuarto_se_va
+C 0xA211 linea
+C 0xA214 CFh: no esta
+C 0xA218 linea
+C 0xA21B columna
+C 0xA21E ¿ha salido?
+L 0xA221 quedan_por_irse
+C 0xA225 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA228 la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+L 0xA22B mira_si_se_ha_ido
+C 0xA22B linea
+C 0xA236 columna
+L 0xA241 se_ha_ido
+C 0xA241 lo quita
+L 0xA245 cuenta_uno
+L 0xA247 hacia_ti_casi_siempre
+L 0xA24C hacia_ti
+L 0xA24F de_que_lado_estas
+C 0xA258 ¿esta a tu derecha o a tu izquierda?
+L 0xA261 a_veces_al_reves
+C 0xA261 un numero de la lista del azar
+C 0xA266 a veces, por sorteo, se equivoca de lado
+L 0xA270 cambia_de_altura Cada tantos puntos, a sorteo: sigue, sube o baja
+C 0xA273 cada cuantos puntos cambian de altura
+C 0xA276 cada cuantos puntos cambian de altura
+C 0xA277 cada cuantos puntos cambian de altura
+C 0xA27E un numero de la lista del azar
+L 0xA291 sube_o_baja
+C 0xA29B lo mas arriba
+L 0xA2A6 sube_o_baja_2
+C 0xA2A6 lo mas abajo que van los enemigos
+L 0xA2B1 suelta_un_tesoro
+C 0xA2B4 las vasijas de la oleada, o los tesoros del mar
+C 0xA2B8 como va cada vasija o tesoro
+C 0xA2BC cuatro bytes por sprite
+L 0xA2C1 busca_tesoro
+C 0xA2C1 linea
+C 0xA2C4 CFh: no esta
+L 0xA2D0 este_tesoro
+C 0xA2D0 linea
+C 0xA2D3 columna
+C 0xA2D6 color
+C 0xA2DA un numero de la lista del azar
+C 0xA2DF como va cada vasija o tesoro
+L 0xA2E2 fin_del_tesoro
+L 0xA2E6 mueve_tesoros
+C 0xA2E6 la cuenta de los enemigos
+C 0xA2EA una cuenta atras que se recarga sola
+L 0xA2EE mueve_los_cuatro
+C 0xA2EE las vasijas de la oleada, o los tesoros del mar
+C 0xA2F2 como va cada vasija o tesoro
+L 0xA2F8 un_tesoro
+C 0xA2F8 linea
+C 0xA2FB CFh: no esta
+C 0xA2FF sube y baja mientras va
+L 0xA302 otro_tesoro
+C 0xA302 cuatro bytes por sprite
+L 0xA30C explota
+C 0xA311 las tres explosiones de los enemigos
+C 0xA315 lo que dura cada explosion
+C 0xA319 cuatro bytes por sprite
+L 0xA31E busca_explosion
+C 0xA31E lo que dura cada explosion
+C 0xA325 linea
+C 0xA328 columna
+C 0xA32B lo que dura cada explosion
+L 0xA335 otra_explosion
+C 0xA337 cuatro bytes por sprite, y uno de cuenta
+L 0xA341 explota_pequeno
+C 0xA346 las otras tres explosiones
+C 0xA34A lo que dura cada explosion de las otras
+C 0xA34E cuatro bytes por sprite
+L 0xA353 busca_explosion_2
+C 0xA353 lo que dura cada explosion de las otras
+C 0xA35A linea
+C 0xA35D columna
+C 0xA360 lo que dura cada explosion de las otras
+L 0xA36A otra_explosion_2
+C 0xA36C cuatro bytes por sprite, y uno de cuenta
+L 0xA376 altura_al_azar
+C 0xA376 un numero de la lista del azar
+L 0xA37F aviso_de_la_fabrica Por que puerta van a salir: la que esta mas lejos de ti
+C 0xA37F el jugador: linea
+C 0xA385 compara dos numeros
+L 0xA38F pinta_el_aviso
+C 0xA38F el color del aviso de la fabrica
+C 0xA392 en los colores de los caracteres
+C 0xA395 direccion de la VRAM, para escribir
+C 0xA39A llena
+L 0xA39E bota_en_el_vehiculo
+C 0xA39E el jugador: columna
+C 0xA3A2 entre que lineas esta el muelle
+C 0xA3AD el vehiculo: cuatro sprites
+C 0xA3B4 ¿esta entre los dos margenes?
+C 0xA3BA por que paso va el retroceso; 18h, parado
+C 0xA3BF lo que falta para el paso siguiente del retroceso
+C 0xA3C2 hacia donde bota el vehiculo
+C 0xA3C5 hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0xA3C8 recarga_las_balas Y gasta un salto
+C 0xA3C8 cuanto le queda a la barra de saltos
+C 0xA3CB cuanto le queda a la barra de saltos
+C 0xA3CE el ruido del bote
+C 0xA3D1 cuanto le queda a la barra de saltos
+C 0xA3D5 una cuenta atras que se recarga sola
+C 0xA3D8 cuanto le queda a la barra de saltos
+C 0xA3DD cuanto le queda a la barra de saltos
+C 0xA3E1 el ruido del ultimo salto
+L 0xA3E6 quita_un_salto
+C 0xA3E6 fila 21, columna 2
+C 0xA3ED direccion de la VRAM, para escribir
+C 0xA3F2 un byte a la VRAM
+C 0xA3F4 las balas: cuantas quedan
+C 0xA3F8 las balas: cuantas quedan
+C 0xA3FC las balas: cuantas quedan
+C 0xA400 las balas: con que caracter se pintan
+C 0xA40B un dibujo en la pantalla
+C 0xA40E lo deprisa que va el vehiculo
+C 0xA412 lo deprisa que va el vehiculo
+C 0xA415 la cuenta del muelle
+C 0xA419 la cuenta del muelle
+C 0xA41D el dibujo del muelle
+L 0xA422 mira_a_la_izquierda_tuya
+C 0xA426 que caracter hay ahi
+C 0xA429 ¿se puede pisar?
+C 0xA431 que caracter hay ahi
+C 0xA434 ¿se puede pisar?
+C 0xA43C que caracter hay ahi
+C 0xA43F ¿se puede pisar?
+L 0xA442 mira_a_la_izquierda_fin
+L 0xA444 pared_a_la_izquierda
+C 0xA448 que caracter hay ahi
+C 0xA44B ¿es pared?
+C 0xA453 que caracter hay ahi
+C 0xA456 ¿es pared?
+C 0xA45E que caracter hay ahi
+C 0xA461 ¿es pared?
+L 0xA464 pared_a_la_izquierda_fin
+L 0xA466 compara
+L 0xA46D anda Solo en el suelo
+C 0xA46D si esta en el suelo
+C 0xA473 lo que falta para poder disparar
+C 0xA479 la palanca
+L 0xA485 anda_a_la_derecha
+C 0xA485 pasos a la derecha
+C 0xA489 mueve las piernas
+L 0xA48F un_paso_a_la_derecha
+C 0xA48F ¿hay algo a la derecha?
+L 0xA49C mira_a_la_derecha_2
+C 0xA49E hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0xA4A2 anda_a_la_izquierda
+C 0xA4A2 pasos a la izquierda
+C 0xA4A6 mueve las piernas
+L 0xA4AC un_paso_a_la_izquierda
+C 0xA4AC ¿hay algo a la izquierda?
+L 0xA4B9 mira_a_la_izquierda_2
+C 0xA4BB hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0xA4BF coge_una_recarga
+C 0xA4BF el jugador: linea
+C 0xA4C3 las dos recargas, o el muelle
+C 0xA4CF ¿toca a alguno de estos?
+C 0xA4D3 lo quita
+C 0xA4D7 bota y recarga
+L 0xA4DB hay_techo
+C 0xA4DF que caracter hay ahi
+C 0xA4E9 que caracter hay ahi
+C 0xA4F3 que caracter hay ahi
+L 0xA4F8 hay_techo_fin
+L 0xA4FA puntos_y_record
+C 0xA4FA donde estan sus puntos
+C 0xA501 el record
+L 0xA506 compara_con_el_record
+C 0xA50F ocho cifras, de la mayor a la menor
+L 0xA511 nuevo_record
+C 0xA511 donde estan sus puntos
+C 0xA514 el record
+L 0xA51C escribe_los_puntos
+C 0xA51C fila 23, columna 5
+C 0xA51F los puntos del jugador 1, una cifra por byte
+C 0xA522 seis cifras
+C 0xA525 fila 23, columna 16
+C 0xA528 los puntos del jugador 2
+C 0xA52B seis cifras
+C 0xA52E fila 23, columna 24
+C 0xA531 el record
+C 0xA534 seis cifras
+L 0xA538 seis_cifras
+C 0xA538 direccion de la VRAM, para escribir
+L 0xA53D una_cifra_2
+C 0xA53E un byte a la VRAM
+C 0xA543 el cero del final no cuenta: es fijo
+C 0xA545 un byte a la VRAM
+L 0xA548 mueve_las_piernas
+C 0xA548 la cuenta de los pasos
+C 0xA54C una cuenta atras que se recarga sola
+C 0xA550 que paso de andar
+C 0xA554 una cuenta atras que se recarga sola
+C 0xA557 el jugador: linea
+C 0xA565 dibujo
+C 0xA56A el otro sprite: dibujo
+L 0xA576 bota_bajo_el_barco
+C 0xA576 el jugador: columna
+C 0xA582 por que paso va el retroceso; 18h, parado
+C 0xA587 lo que falta para el paso siguiente del retroceso
+C 0xA58C hacia donde disparo la ultima vez: 0, derecha; 20h, izquierda; 40h, abajo; 60h, arriba
+L 0xA590 choca_con_alguno A, cuantos; BC y DE, los margenes
+C 0xA590 el margen de alto del choque
+C 0xA594 el margen de ancho
+L 0xA599 mira_ese
+C 0xA59D CFh: no esta
+C 0xA5A7 el margen de alto del choque
+C 0xA5AB el margen de ancho
+C 0xA5AF ¿se tocan?
+C 0xA5B5 Z a cero: lo toca
+L 0xA5B6 mira_el_siguiente
+C 0xA5B6 cuatro bytes por sprite
+C 0xA5BE no toca a nadie
+B 0xA5C0 ===== LOS RUIDOS =====
+L 0xA5C0 musica_de_la_sala
+C 0xA5C0 voz C
+C 0xA5C4 la voz: si suena, y como
+C 0xA5C9 las luces del teclado o del joystick
+C 0xA5CC la sala: bit 7, dispersarse; 6, hay oleada; 0, de que lado
+C 0xA5D3 musica de la oleada
+L 0xA5DB sin_oleada
+C 0xA5DB musica de la sala 1
+C 0xA5E1 un numero de la lista del azar
+C 0xA5E9 musica de la sala 2
+C 0xA5EC lo mismo, el otro
+L 0xA5F2 empieza_la_musica
+C 0xA5F2 la voz: si suena, y como
+C 0xA5F5 empieza un sonido
+C 0xA5F8 la voz: el volumen
+C 0xA5FB el apagado de la voz C
+C 0xA5FF el apagado de la voz C
+C 0xA603 el apagado de la voz C
+C 0xA607 el apagado de la voz C
+L 0xA60C ruido_ultima_bala
+C 0xA60C lo importante que es el ruido de la voz A
+C 0xA60F hay algo mas importante sonando
+C 0xA612 calla el disparo
+C 0xA617 lo importante que es el ruido de la voz A
+C 0xA61A voz A
+C 0xA61E la voz: si suena, y como
+C 0xA622 ruido sin balas
+C 0xA625 empieza un sonido
+C 0xA628 la voz: el volumen
+L 0xA62D ruido_ultimo_salto
+C 0xA62D lo importante que es el ruido de la voz A
+C 0xA633 calla el disparo
+C 0xA638 lo importante que es el ruido de la voz A
+C 0xA63B voz A
+C 0xA63F la voz: si suena, y como
+C 0xA643 ruido sin saltos
+C 0xA646 empieza un sonido
+C 0xA649 la voz: el volumen
+L 0xA64E explosion_grave
+L 0xA656 explosion_aguda
+L 0xA65C explosion
+C 0xA65C un registro del sonido
+C 0xA65F voz C
+C 0xA663 la voz: si suena, y como
+C 0xA667 ruido de explosion
+C 0xA66A empieza un sonido
+C 0xA66D la voz: el volumen
+C 0xA670 el apagado de la voz C
+C 0xA674 el apagado de la voz C
+C 0xA678 el apagado de la voz C
+C 0xA67B el apagado de la voz C
+L 0xA680 ruido_al_salir_enemigo
+C 0xA682 si suena algun motor
+C 0xA685 lo importante que es el de la voz B
+C 0xA68D lo importante que es el de la voz B
+C 0xA690 voz B
+C 0xA694 la voz: si suena, y como
+C 0xA698 ruido de enemigo
+C 0xA69B empieza un sonido
+C 0xA69E la voz: el volumen
+C 0xA6A2 el apagado de la voz B
+C 0xA6A6 el apagado de la voz B
+C 0xA6AA el apagado de la voz B
+C 0xA6AE el apagado de la voz B
+L 0xA6B3 motor_de_la_fabrica
+C 0xA6B3 lo importante que es el de la voz B
+C 0xA6B9 si suena algun motor
+C 0xA6C1 el tono del motor de la fabrica
+C 0xA6C5 un registro del sonido
+C 0xA6CB un registro del sonido
+C 0xA6D0 lee un registro del sonido
+C 0xA6DA un numero de la lista del azar
+L 0xA6E3 otro_tono
+C 0xA6E4 el tono del motor de la fabrica
+L 0xA6E9 sube_el_volumen
+C 0xA6ED un registro del sonido
+L 0xA6F1 motor_del_helicoptero
+C 0xA6F1 lo importante que es el de la voz B
+C 0xA6F7 si suena algun motor
+C 0xA700 un registro del sonido
+C 0xA706 un registro del sonido
+C 0xA70B lee un registro del sonido
+L 0xA715 sube_de_tres_en_tres
+C 0xA71B un registro del sonido
+L 0xA71F ruido_bomba_del_mar
+C 0xA71F lo importante que es el de la voz B
+C 0xA727 lo importante que es el de la voz B
+C 0xA72A voz B
+C 0xA72E la voz: si suena, y como
+C 0xA732 ruido en el mar
+C 0xA735 empieza un sonido
+C 0xA738 la voz: el volumen
+C 0xA73C el apagado de la voz B
+C 0xA740 el apagado de la voz B
+C 0xA744 el apagado de la voz B
+C 0xA748 el apagado de la voz B
+L 0xA74D ruido_oleada
+C 0xA74F lo importante que es el de la voz B
+C 0xA752 musica empieza oleada
+C 0xA755 voz B
+C 0xA759 la voz: si suena, y como
+C 0xA75D empieza un sonido
+C 0xA760 la voz: el volumen
+C 0xA764 el apagado de la voz B
+C 0xA768 el apagado de la voz B
+C 0xA76C el apagado de la voz B
+C 0xA770 el apagado de la voz B
+L 0xA775 ruido_vasija
+C 0xA775 lo importante que es el de la voz B
+C 0xA77D lo importante que es el ruido de la voz A
+C 0xA780 lo importante que es el de la voz B
+C 0xA783 musica vasija a
+C 0xA786 musica vasija b
+C 0xA789 voz A
+C 0xA78D la voz: si suena, y como
+C 0xA791 empieza un sonido
+C 0xA795 voz B
+C 0xA799 la voz: si suena, y como
+C 0xA79D empieza un sonido
+L 0xA7A1 ruido_enemigo_de_la_sala
+C 0xA7A1 lo importante que es el de la voz B
+C 0xA7A9 lo importante que es el ruido de la voz A
+C 0xA7AC lo importante que es el de la voz B
+C 0xA7AF musica enemigo a1
+C 0xA7B2 musica enemigo b1
+C 0xA7B5 un numero de la lista del azar
+C 0xA7BC musica enemigo a2
+C 0xA7BF musica enemigo b2
+L 0xA7C2 a_dos_voces
+C 0xA7C2 voz A
+C 0xA7C6 la voz: si suena, y como
+C 0xA7CA empieza un sonido
+C 0xA7CE voz B
+C 0xA7D2 la voz: si suena, y como
+C 0xA7D6 empieza un sonido
+L 0xA7DA ruido_misil
+C 0xA7DA lo importante que es el de la voz B
+C 0xA7E2 si suena una bomba
+C 0xA7E5 la cuenta de la bomba que cae
+C 0xA7E9 lo importante que es el de la voz B
+C 0xA7EF un registro del sonido
+C 0xA7F5 un registro del sonido
+C 0xA7FB un registro del sonido
+L 0xA7FF misil_que_cae
+C 0xA7FF si suena una bomba
+C 0xA805 la cuenta de la bomba que cae
+C 0xA809 una cuenta atras que se recarga sola
+C 0xA811 lee un registro del sonido
+C 0xA816 un registro del sonido
+L 0xA819 cada_vez_mas_agudo
+C 0xA81B lee un registro del sonido
+C 0xA831 un registro del sonido
+L 0xA835 acaba_el_misil
+C 0xA835 calla la bomba
+L 0xA839 calla_el_misil
+C 0xA83B si suena una bomba
+C 0xA841 un registro del sonido
+C 0xA844 lo importante que es el de la voz B
+C 0xA84C lo importante que es el de la voz B
+L 0xA850 calla_el_motor
+C 0xA852 si suena algun motor
+C 0xA858 un registro del sonido
+C 0xA85B lo importante que es el de la voz B
+C 0xA863 lo importante que es el de la voz B
+L 0xA867 ruido_pulpo
+C 0xA867 lo importante que es el de la voz B
+C 0xA86F lo importante que es el de la voz B
+C 0xA872 voz B
+C 0xA876 la voz: si suena, y como
+C 0xA87A ruido de pulpo
+C 0xA87D empieza un sonido
+C 0xA880 la voz: el volumen
+C 0xA884 el apagado de la voz B
+C 0xA888 el apagado de la voz B
+C 0xA88C el apagado de la voz B
+C 0xA890 el apagado de la voz B
+L 0xA895 ruido_tesoro
+C 0xA895 lo importante que es el de la voz C
+C 0xA89D lo importante que es el de la voz C
+C 0xA8A0 voz C
+C 0xA8A4 la voz: si suena, y como
+C 0xA8A8 ruido de tesoro
+C 0xA8AB empieza un sonido
+C 0xA8AE la voz: el volumen
+L 0xA8B3 ruido_bote
+C 0xA8B3 lo importante que es el ruido de la voz A
+C 0xA8B9 calla el disparo
+C 0xA8BE lo importante que es el ruido de la voz A
+C 0xA8C1 voz A
+C 0xA8C5 la voz: si suena, y como
+C 0xA8C9 ruido de bote
+C 0xA8CC empieza un sonido
+C 0xA8CF la voz: el volumen
+L 0xA8D4 burbujas
+C 0xA8D4 lo importante que es el ruido de la voz A
+C 0xA8DC tonos de burbujas
+C 0xA8DF la cuenta de las burbujas
+C 0xA8E6 un registro del sonido
+C 0xA8EC un registro del sonido
+C 0xA8F1 lee un registro del sonido
+C 0xA8F9 la cuenta de las burbujas
+C 0xA8FD una cuenta atras que se recarga sola
+L 0xA902 suben_de_volumen
+C 0xA906 un registro del sonido
+L 0xA90A ruido_disparo
+C 0xA90A lo importante que es el ruido de la voz A
+C 0xA912 si suena un disparo
+C 0xA915 la cuenta del disparo
+C 0xA91A lo importante que es el ruido de la voz A
+C 0xA91F voz A
+C 0xA925 un registro del sonido
+C 0xA92B un registro del sonido
+C 0xA931 un registro del sonido
+L 0xA935 sigue_el_disparo
+C 0xA935 si suena un disparo
+C 0xA93B la cuenta del disparo
+C 0xA93F una cuenta atras que se recarga sola
+C 0xA947 lee un registro del sonido
+C 0xA94C un registro del sonido
+L 0xA94F cada_vez_mas_grave
+C 0xA951 lee un registro del sonido
+C 0xA967 un registro del sonido
+L 0xA96B acaba_el_disparo
+C 0xA96B calla el disparo
+L 0xA96F calla_el_disparo
+C 0xA971 si suena un disparo
+C 0xA977 un registro del sonido
+C 0xA97A lo importante que es el ruido de la voz A
+C 0xA982 lo importante que es el ruido de la voz A
+L 0xA986 musica_de_morir
+C 0xA986 calla el disparo
+C 0xA989 calla la bomba
+C 0xA98E lo importante que es el ruido de la voz A
+C 0xA991 lo importante que es el de la voz B
+C 0xA994 voz A
+C 0xA998 la voz: si suena, y como
+C 0xA99C musica muerte a
+C 0xA99F empieza un sonido
+C 0xA9A2 la voz: el volumen
+C 0xA9A6 voz B
+C 0xA9AA la voz: si suena, y como
+C 0xA9AE musica muerte b
+C 0xA9B1 empieza un sonido
+C 0xA9B4 la voz: el volumen
+L 0xA9B9 musica_del_letrero
+C 0xA9BB lo importante que es el ruido de la voz A
+C 0xA9BE lo importante que es el de la voz B
+C 0xA9C1 voz A
+C 0xA9C5 la voz: si suena, y como
+C 0xA9C9 musica letrero a
+C 0xA9CC empieza un sonido
+C 0xA9CF la voz: el volumen
+C 0xA9D3 voz B
+C 0xA9D7 la voz: si suena, y como
+C 0xA9DB musica letrero b
+C 0xA9DE empieza un sonido
+C 0xA9E1 la voz: el volumen
+C 0xA9E5 el apagado de la voz B
+C 0xA9E9 el apagado de la voz B
+C 0xA9ED el apagado de la voz B
+C 0xA9F1 el apagado de la voz B
+L 0xA9F6 ruido_al_andar
+C 0xA9F6 lo importante que es el ruido de la voz A
+C 0xA9FE lo importante que es el ruido de la voz A
+C 0xAA01 voz A
+C 0xAA05 la voz: si suena, y como
+C 0xAA09 ruido de paso
+C 0xAA0C empieza un sonido
+C 0xAA0F la voz: el volumen
+C 0xAA13 el apagado de la voz A
+C 0xAA17 el apagado de la voz A
+C 0xAA1B el apagado de la voz A
+C 0xAA1F el apagado de la voz A
+L 0xAA24 ruido_del_aire
+C 0xAA24 lo importante que es el ruido de la voz A
+C 0xAA2C lo importante que es el ruido de la voz A
+C 0xAA2F voz A
+C 0xAA33 la voz: si suena, y como
+C 0xAA37 ruido del helicoptero
+C 0xAA3A empieza un sonido
+C 0xAA3D la voz: el volumen
+C 0xAA41 el apagado de la voz A
+C 0xAA45 el apagado de la voz A
+C 0xAA49 el apagado de la voz A
+C 0xAA4D el apagado de la voz A
+L 0xAA52 ruido_disparo_en_el_agua
+C 0xAA52 lo importante que es el ruido de la voz A
+C 0xAA5A lo importante que es el ruido de la voz A
+C 0xAA5D voz A
+C 0xAA61 la voz: si suena, y como
+C 0xAA65 ruido de disparo en el mar
+C 0xAA68 empieza un sonido
+C 0xAA6B la voz: el volumen
+C 0xAA6F el apagado de la voz A
+C 0xAA73 el apagado de la voz A
+C 0xAA77 el apagado de la voz A
+C 0xAA7B el apagado de la voz A
+L 0xAA80 toca_voz_a
+C 0xAA80 voz A
+C 0xAA87 un paso de esta voz
+L 0xAA8B toca_voz_b
+C 0xAA8B voz B
+C 0xAA92 un paso de esta voz
+L 0xAA96 toca_voz_c
+C 0xAA96 voz C
+C 0xAA9D un paso de esta voz
+L 0xAAA1 toca D, el registro del volumen; E, el del tono
+C 0xAAA1 callada
+C 0xAAA6 la voz: lo que queda de nota
+C 0xAAAA la voz: lo que queda de nota
+C 0xAAAD las dos ultimas, sin sonido
+C 0xAAB4 la voz: si suena, y como
+C 0xAABD un registro del sonido
+L 0xAAC1 nota_siguiente
+C 0xAAC1 la voz: por donde va
+C 0xAAC4 la voz: por donde va
+C 0xAAD1 la voz: si suena, y como
+C 0xAAD8 un registro del sonido
+C 0xAADB lo importante que es el ruido de la voz A
+C 0xAAE3 lo importante que es el ruido de la voz A
+L 0xAAE6 pone_la_nota
+C 0xAAE6 la voz: si suena, y como
+C 0xAAF1 un registro del sonido
+C 0xAAFB un registro del sonido
+L 0xAB00 pone_el_volumen
+C 0xAB01 la voz: el volumen
+C 0xAB04 la voz: el volumen de ahora
+C 0xAB07 la voz: si suena, y como
+L 0xAB13 y_por_donde_va
+C 0xAB13 un registro del sonido
+L 0xAB26 apaga_las_notas
+C 0xAB26 voz A
+C 0xAB2A el apagado de la voz A
+L 0xAB33 una_voz
+C 0xAB33 la voz: si suena, y como
+C 0xAB39 la voz: el volumen de ahora
+C 0xAB40 una cuenta atras que se recarga sola
+C 0xAB45 el apagado de la voz A
+L 0xAB48 baja_el_volumen
+C 0xAB48 la voz: el volumen de ahora
+L 0xAB4F lo_escribe
+C 0xAB50 la voz: el volumen de ahora
+C 0xAB53 un registro del sonido
+L 0xAB56 la_otra_voz
+C 0xAB58 tres bytes de apagado por voz
+L 0xAB65 empieza_sonido
+C 0xAB65 el apagado de la voz A
+C 0xAB69 el apagado de la voz A
+C 0xAB6C el apagado de la voz B
